@@ -567,10 +567,46 @@
    ],
    "editorial_take": null,
    "practice_implications": "The relative benefit of lowering blood pressure does not depend on baseline cardiovascular risk, which supports treating on the basis of expected absolute gain rather than withholding treatment because estimated risk is low. In practice that still leaves risk-based thresholds largely intact: at a predicted 5-year risk below 4%, 255 people must be treated for 5 years to prevent one major cardiovascular event, while the relative excess of hypotension, renal and fall-related events is undiminished. The findings argue for shared decision-making at low risk, with longer treatment horizons and tolerability as the deciding considerations, rather than for a blanket lowering of treatment thresholds."
+  },
+  "43070203": {
+   "bottom_line": "A study-level meta-analysis of 6 contemporary randomized trials and 2015 patients with paroxysmal atrial fibrillation found pulsed field ablation faster than thermal ablation, with fewer peri-procedural serious adverse events (RR 0.58, 95% CI 0.35 to 0.96; P=0.036) and less atrial arrhythmia recurrence (RR 0.86, 95% CI 0.75 to 0.99; P=0.03); the efficacy advantage came entirely from the cryoballoon comparison (RR 0.80, 95% CI 0.65 to 0.97; P=0.03), with no difference against contemporary radiofrequency (RR 0.93, 95% CI 0.77 to 1.13; P=0.48).",
+   "design": "Aggregate (study-level) data systematic review and random-effects meta-analysis of 6 contemporary randomized controlled trials, with predefined subgroup analyses by thermal ablation modality (cryoballoon versus radiofrequency). Search dates, databases and registration not reported in the material provided.",
+   "population": "2015 patients with paroxysmal atrial fibrillation undergoing first-line or de novo catheter ablation in 6 contemporary randomized trials. Age, sex, comorbidity, left atrial size and follow-up duration not reported in the material provided.",
+   "intervention": "Pulsed field ablation. Catheter platforms, lesion sets and energy settings not reported in the material provided.",
+   "comparison": "Contemporary thermal ablation, pooled and then separately as cryoballoon ablation and radiofrequency ablation.",
+   "outcomes": "Atrial arrhythmia recurrence: risk ratio 0.86 (95% CI, 0.75 to 0.99; P=0.03) for pulsed field ablation versus pooled thermal ablation. Peri-procedural serious adverse events: risk ratio 0.58 (95% CI, 0.35 to 0.96; P=0.036). Procedural performance: significantly shorter procedure time, left atrial dwell time and total ablation time with pulsed field ablation (all P<0.001); fluoroscopy time and anesthetic strategy comparable. Which of these was designated the primary endpoint of the meta-analysis is not reported in the material provided, and absolute event numbers and rates are not reported.",
+   "key_results": [
+    "Atrial arrhythmia recurrence, pulsed field versus pooled thermal ablation: risk ratio 0.86 (95% CI, 0.75 to 0.99; P=0.03).",
+    "Versus cryoballoon ablation: risk ratio 0.80 (95% CI, 0.65 to 0.97; P=0.03).",
+    "Versus contemporary radiofrequency ablation: risk ratio 0.93 (95% CI, 0.77 to 1.13; P=0.48).",
+    "Peri-procedural serious adverse events: risk ratio 0.58 (95% CI, 0.35 to 0.96; P=0.036).",
+    "Persistent phrenic nerve palsy and pulmonary vein stenosis occurred exclusively after thermal ablation.",
+    "Procedure time, left atrial dwell time and total ablation time were all significantly shorter with pulsed field ablation (all P<0.001); fluoroscopy time and anesthetic strategy were comparable.",
+    "Six randomized trials, 2015 patients in total. Heterogeneity statistics, funding and follow-up duration not reported in the material provided."
+   ],
+   "strengths": [
+    "Restricted to randomized trials and to contemporary thermal comparators, which avoids the selection bias and the obsolete-control problem that limit the many registry comparisons of pulsed field ablation.",
+    "Addresses a question clinicians face at the point of modality choice, and reports efficiency, safety and efficacy from the same pooled population rather than from separate sources.",
+    "The subgroup analysis by thermal modality was predefined and is the most clinically useful part of the paper, since it separates the cryoballoon from the radiofrequency comparison instead of hiding both inside a pooled estimate.",
+    "Energy-specific complications (persistent phrenic nerve palsy, pulmonary vein stenosis) are reported separately, which is the mechanistically appropriate way to compare thermal and non-thermal injury."
+   ],
+   "limitations": [
+    "Study-level rather than individual-participant data, so patient-level effect modification cannot be assessed and the subgroup comparisons are between trials, not within them.",
+    "Both pooled estimates sit against the boundary of significance (recurrence upper confidence limit 0.99, serious adverse events upper limit 0.96); the recurrence benefit corresponds to a 14% relative reduction that would not survive much additional data in the other direction.",
+    "Only 6 trials and 2015 patients, so peri-procedural serious adverse events are rare and the safety risk ratio rests on few events; absolute event counts are not reported in the material provided.",
+    "The pooled thermal comparison mixes cryoballoon and radiofrequency, and the subgroup analysis shows the pooled recurrence benefit is driven entirely by cryoballoon trials, so the headline conclusion overstates the case against radiofrequency.",
+    "Multiple endpoints (efficiency, safety, efficacy, subgroups) were tested without any stated adjustment for multiplicity in the material provided.",
+    "Recurrence detection varied by the monitoring strategy of each component trial, which is not described here; shorter procedure times may reflect operator learning curves and site selection in early pulsed field trials rather than the technology alone.",
+    "Heterogeneity statistics, follow-up duration, blinding of endpoint adjudication, search strategy, protocol registration and funding are not reported in the material provided.",
+    "Confined to paroxysmal atrial fibrillation; nothing here applies to persistent atrial fibrillation or to beyond-pulmonary-vein lesion sets, and the recently raised question of cerebrovascular events after pulsed field ablation is not addressed."
+   ],
+   "editorial_take": null,
+   "practice_implications": "For paroxysmal atrial fibrillation, randomized evidence now supports pulsed field ablation as at least equivalent to thermal ablation with shorter procedures and fewer peri-procedural serious adverse events, and with the energy-specific hazards of phrenic nerve palsy and pulmonary vein stenosis absent. The efficacy case is specifically against the cryoballoon; against contemporary radiofrequency, recurrence was no different, so choice between those two can continue to rest on workflow, lab throughput and operator experience rather than expected freedom from arrhythmia. Longer follow-up, persistent atrial fibrillation populations and the unresolved question of peri-procedural cerebrovascular events remain outstanding."
   }
  },
  "basis": {
-  "43084787": "abstract"
+  "43084787": "abstract",
+  "43070203": "abstract"
  },
  "candidates": [
   {
