@@ -57,7 +57,188 @@
   "43055692"
  ],
  "selected": [],
- "triage": {},
+ "triage": {
+  "43084787": {
+   "pmid": "43084787",
+   "cardiology_relevant": true,
+   "design": "meta_analysis",
+   "subspecialty": "hypertension",
+   "sample_size": 357440,
+   "impact": 5,
+   "reason": "Individual-participant meta-analysis of 51 trials and 357,440 people showing a consistent 10% relative reduction in major cardiovascular events per 5 mm Hg across the whole risk spectrum, including predicted 5-year risk below 4%, which directly informs treatment thresholds."
+  },
+  "43096922": {
+   "pmid": "43096922",
+   "cardiology_relevant": true,
+   "design": "observational",
+   "subspecialty": "interventional",
+   "sample_size": 146958,
+   "impact": 3,
+   "reason": "Large multinational registry report describing contemporary STEMI care and quality indicators, informative for benchmarking but descriptive rather than practice changing."
+  },
+  "43084322": {
+   "pmid": "43084322",
+   "cardiology_relevant": true,
+   "design": "other",
+   "subspecialty": "cardiac_surgery",
+   "sample_size": null,
+   "impact": 2,
+   "reason": "Narrative review proposing a risk-adapted framework for antithrombotic therapy after CABG without new data."
+  },
+  "43076208": {
+   "pmid": "43076208",
+   "cardiology_relevant": false,
+   "design": "rct",
+   "subspecialty": "acute_critical_care",
+   "sample_size": 1646,
+   "impact": 2,
+   "reason": "Well conducted prehospital sepsis fluid trial, but the question is emergency and critical care rather than cardiology."
+  },
+  "43076168": {
+   "pmid": "43076168",
+   "cardiology_relevant": false,
+   "design": "rct",
+   "subspecialty": "acute_critical_care",
+   "sample_size": 2048,
+   "impact": 2,
+   "reason": "Prehospital ceftriaxone trial in suspected sepsis; a solid negative result but outside cardiology practice."
+  },
+  "43070415": {
+   "pmid": "43070415",
+   "cardiology_relevant": false,
+   "design": "meta_analysis",
+   "subspecialty": "general",
+   "sample_size": 2964,
+   "impact": 2,
+   "reason": "Cochrane review of pathogen-reduced platelet transfusion in haematology and oncology patients, with no cardiology-specific application."
+  },
+  "43076474": {
+   "pmid": "43076474",
+   "cardiology_relevant": false,
+   "design": "meta_analysis",
+   "subspecialty": "general",
+   "sample_size": 492,
+   "impact": 2,
+   "reason": "Individual-participant meta-analysis of maternal sildenafil for fetal growth restriction, an obstetric question despite the neonatal pulmonary hypertension signal."
+  },
+  "43075921": {
+   "pmid": "43075921",
+   "cardiology_relevant": true,
+   "design": "meta_analysis",
+   "subspecialty": "structural_valve",
+   "sample_size": 178525,
+   "impact": 3,
+   "reason": "Pooled observational data only, with I2 of 95% and obvious scope for selection bias, so the mortality association after TAVI or SAVR cannot be taken as causal."
+  },
+  "43094252": {
+   "pmid": "43094252",
+   "cardiology_relevant": true,
+   "design": "rct_secondary",
+   "subspecialty": "electrophysiology",
+   "sample_size": 232,
+   "impact": 3,
+   "reason": "Post hoc simulation across two randomised ablation trials that usefully reframes OCEAN/ALONE-AF eligibility as low burden rather than true freedom from atrial tachyarrhythmia, but it changes no management decision."
+  },
+  "43085557": {
+   "pmid": "43085557",
+   "cardiology_relevant": true,
+   "design": "meta_analysis",
+   "subspecialty": "electrophysiology",
+   "sample_size": 21915,
+   "impact": 3,
+   "reason": "Meta-analysis of 28 mostly non-randomised studies with only 41 events, and the authors themselves call the doubled 30-day stroke or transient ischaemic attack signal hypothesis-generating."
+  },
+  "43084315": {
+   "pmid": "43084315",
+   "cardiology_relevant": true,
+   "design": "rct_secondary",
+   "subspecialty": "imaging",
+   "sample_size": 1769,
+   "impact": 3,
+   "reason": "Post hoc SCOT-HEART analysis confirming that quantitative plaque metrics stay prognostic to 10 years, extending rather than changing the trial's message."
+  },
+  "43083514": {
+   "pmid": "43083514",
+   "cardiology_relevant": true,
+   "design": "rct_secondary",
+   "subspecialty": "heart_failure",
+   "sample_size": 175,
+   "impact": 3,
+   "reason": "Biomarker substudy of MAPLE-HCM reporting only surrogate endpoints, offering mechanistic support for aficamten over metoprolol without new clinical outcome data."
+  },
+  "43076840": {
+   "pmid": "43076840",
+   "cardiology_relevant": true,
+   "design": "observational",
+   "subspecialty": "structural_valve",
+   "sample_size": 1179,
+   "impact": 3,
+   "reason": "Propensity-weighted comparison of a multicentre transcatheter tricuspid valve replacement registry against a single-centre medical therapy cohort from a different era, so the survival advantage is hypothesis-generating pending randomised trials."
+  },
+  "43072901": {
+   "pmid": "43072901",
+   "cardiology_relevant": true,
+   "design": "rct",
+   "subspecialty": "thrombosis_vascular",
+   "sample_size": 81,
+   "impact": 2,
+   "reason": "Small randomised pharmacodynamic study with platelet reactivity endpoints only, informative mechanistically but with no clinical outcomes."
+  },
+  "43070203": {
+   "pmid": "43070203",
+   "cardiology_relevant": true,
+   "design": "meta_analysis",
+   "subspecialty": "electrophysiology",
+   "sample_size": 2015,
+   "impact": 4,
+   "reason": "Meta-analysis restricted to six contemporary randomised trials showing pulsed field ablation has fewer peri-procedural serious adverse events and less arrhythmia recurrence than thermal ablation, driven by the cryoballoon comparison, which speaks directly to current modality choice."
+  },
+  "43070192": {
+   "pmid": "43070192",
+   "cardiology_relevant": true,
+   "design": "other",
+   "subspecialty": "electrophysiology",
+   "sample_size": 23,
+   "impact": 2,
+   "reason": "First-in-man single-arm feasibility study of a new mapping system in 23 patients with no control group."
+  },
+  "43055105": {
+   "pmid": "43055105",
+   "cardiology_relevant": true,
+   "design": "other",
+   "subspecialty": "congenital",
+   "sample_size": null,
+   "impact": 2,
+   "reason": "AHA science advisory combining a practice survey with a narrative review, providing practical guidance for paediatric heart failure in the absence of trial evidence."
+  },
+  "43066666": {
+   "pmid": "43066666",
+   "cardiology_relevant": true,
+   "design": "other",
+   "subspecialty": "heart_failure",
+   "sample_size": 81,
+   "impact": 1,
+   "reason": "Rationale and design paper for a mechanistic semaglutide trial in obesity-related HFpEF; no results reported."
+  },
+  "43074159": {
+   "pmid": "43074159",
+   "cardiology_relevant": true,
+   "design": "rct_secondary",
+   "subspecialty": "structural_valve",
+   "sample_size": 300,
+   "impact": 4,
+   "reason": "Extended follow-up of the randomised TRI-FR trial showing tricuspid edge-to-edge repair reduced first composite events and recurrent heart failure hospitalisation over a median 30.8 months, the first randomised event data for this therapy."
+  },
+  "43071371": {
+   "pmid": "43071371",
+   "cardiology_relevant": false,
+   "design": "observational",
+   "subspecialty": "general",
+   "sample_size": 29281,
+   "impact": 2,
+   "reason": "Population cohort comparing COPD diagnostic definitions, a respiratory medicine question despite the cardiopulmonary imaging cohort."
+  }
+ },
  "summaries": {},
  "basis": {},
  "candidates": [
