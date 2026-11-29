@@ -531,8 +531,47 @@
    "reason": "Genome-wide methylation signatures separating heart failure phenotypes from healthy controls with an area under the curve of 0.97 to 0.98, a discovery-stage biomarker with no demonstrated incremental clinical use."
   }
  },
- "summaries": {},
- "basis": {},
+ "summaries": {
+  "43084787": {
+   "bottom_line": "In an individual-participant meta-analysis of 51 randomized trials and 357,440 participants, each 5-mm Hg reduction in systolic blood pressure lowered major cardiovascular events by a constant relative 10% (HR 0.90, 95% CI 0.88 to 0.92) across every decile of predicted 5-year risk, including those below 4%; absolute benefit, however, tracked baseline risk (NNT 38 in the highest decile vs 255 in the lowest), so the case for treating low-risk people rests on how much absolute gain is judged worthwhile against a parallel relative increase in hypotension, renal and fall-related adverse events.",
+   "design": "Systematic review and individual participant data meta-analysis of 51 randomized trials comparing antihypertensive treatment with placebo, an active comparator or usual care (PROSPERO CRD42018099283). Participants were grouped into deciles of predicted 5-year risk of a major cardiovascular event.",
+   "population": "357,440 participants from 51 randomized trials: 169,042 in the intervention group and 188,398 in the comparator group. Median predicted 5-year risk of a major cardiovascular event 12.3% (lowest decile <4%, highest decile >27%). Median follow-up 4.2 years. Further baseline characteristics not reported in the material provided.",
+   "intervention": "Antihypertensive (blood-pressure-lowering) treatment. Drug classes, doses and achieved blood pressures not reported in the material provided.",
+   "comparison": "Placebo, an active comparator, or usual care. Safety outcomes were assessed only in the trials comparing antihypertensive treatment with placebo or usual care.",
+   "outcomes": "Primary outcome: first occurrence of a major cardiovascular event (fatal or nonfatal stroke, fatal or nonfatal ischemic heart disease, or heart failure resulting in death or hospitalization). Hazard ratio per 5-mm Hg reduction in systolic blood pressure 0.90 (95% CI, 0.88 to 0.92), with no evidence of variation across risk deciles. P values not reported. Three prespecified safety composites were also assessed: cardiovascular or hemodynamic events (palpitations, bradycardia or hypotension), adverse renal events, and neurovestibular or fall-associated events.",
+   "key_results": [
+    "A major cardiovascular event occurred in 19,202 of the intervention group (11.4%) and 24,398 of the comparator group (13.0%) over a median 4.2 years.",
+    "Hazard ratio for a major cardiovascular event per 5-mm Hg systolic reduction was 0.90 (95% CI, 0.88 to 0.92), with no evidence of variation across the ten risk deciles.",
+    "Absolute reduction in 5-year cumulative risk was 2.6 percentage points in the highest risk decile versus 0.4 percentage points in the lowest.",
+    "Number needed to treat over 5 years to prevent one major cardiovascular event was 38 in the highest decile and 255 in the lowest.",
+    "Cardiovascular or hemodynamic events (palpitations, bradycardia or hypotension): 12.0 versus 6.5 per 1000 person-years with treatment versus placebo or usual care.",
+    "Adverse renal events: 3.3 versus 2.2 per 1000 person-years. Neurovestibular or fall-associated events: 19.1 versus 16.6 per 1000 person-years.",
+    "The relative increase in risk for each safety composite did not appear to vary across risk deciles.",
+    "Funded by the British Heart Foundation."
+   ],
+   "strengths": [
+    "Individual participant data from 51 randomized trials and 357,440 people, which allows risk to be recalculated uniformly for every participant rather than relying on each trial's published subgroups.",
+    "Randomized comparisons throughout, so the relative effect estimate is not vulnerable to the confounding that limits observational analyses of treatment thresholds.",
+    "The question of effect modification by baseline risk is addressed with ten deciles spanning <4% to >27% predicted 5-year risk, and the primary outcome is a composite of hard clinical endpoints with 43,600 events in total.",
+    "Harms were assessed with three prespecified composite safety outcomes, and only against placebo or usual care, which is the appropriate comparison for judging treatment-attributable adverse effects.",
+    "Prospectively registered protocol (PROSPERO CRD42018099283) and non-industry funding."
+   ],
+   "limitations": [
+    "Relative effects were expressed per 5-mm Hg of systolic reduction; achieved blood-pressure differences, drug classes and starting blood pressures are not reported in the material provided, so it is unclear which regimens and what baseline pressures underlie the low-risk deciles.",
+    "No P values or formal interaction test results are reported for the absence of variation across deciles; absence of evidence of heterogeneity is not the same as demonstrated uniformity, and power to detect modest effect modification in the lowest decile is unstated.",
+    "The lowest decile derives its low absolute benefit from few events, and the trials were not designed to recruit low-risk participants, so these participants are a subset of trials enrolling mainly higher-risk people rather than a representative low-risk population.",
+    "Safety outcomes came only from the placebo or usual-care trials, a different and smaller subset than the efficacy analysis, and were reported as incidence rates without relative effect estimates or confidence intervals in the material provided.",
+    "Hemodynamic adverse events nearly doubled in rate (12.0 vs 6.5 per 1000 person-years); in the lowest decile this harm is of similar order to the cardiovascular benefit, which the headline conclusion does not quantify.",
+    "The predicted-risk model used for decile assignment, its calibration and the handling of between-trial heterogeneity are not described in the material provided.",
+    "Median follow-up of 4.2 years leaves lifetime benefit of treating low-risk, typically younger people unmeasured; adherence and longer-term harms are not addressed."
+   ],
+   "editorial_take": null,
+   "practice_implications": "The relative benefit of lowering blood pressure does not depend on baseline cardiovascular risk, which supports treating on the basis of expected absolute gain rather than withholding treatment because estimated risk is low. In practice that still leaves risk-based thresholds largely intact: at a predicted 5-year risk below 4%, 255 people must be treated for 5 years to prevent one major cardiovascular event, while the relative excess of hypotension, renal and fall-related events is undiminished. The findings argue for shared decision-making at low risk, with longer treatment horizons and tolerability as the deciding considerations, rather than for a blanket lowering of treatment thresholds."
+  }
+ },
+ "basis": {
+  "43084787": "abstract"
+ },
  "candidates": [
   {
    "pmid": "43103603",
