@@ -237,6 +237,186 @@
    "sample_size": 29281,
    "impact": 2,
    "reason": "Population cohort comparing COPD diagnostic definitions, a respiratory medicine question despite the cardiopulmonary imaging cohort."
+  },
+  "43083520": {
+   "pmid": "43083520",
+   "cardiology_relevant": true,
+   "design": "observational",
+   "subspecialty": "cardiac_surgery",
+   "sample_size": 2993,
+   "impact": 3,
+   "reason": "Large multicentre prospective cohort mapping patient-reported recovery trajectories after cardiac surgery; descriptive and hypothesis-generating about modifiable factors rather than practice changing."
+  },
+  "43078291": {
+   "pmid": "43078291",
+   "cardiology_relevant": true,
+   "design": "meta_analysis",
+   "subspecialty": "electrophysiology",
+   "sample_size": null,
+   "impact": 3,
+   "reason": "Pooling of 43 observational reports found only workflow and haemolysis-biomarker differences between pulsed field ablation platforms, with no platform superior on complications or durability."
+  },
+  "43076847": {
+   "pmid": "43076847",
+   "cardiology_relevant": true,
+   "design": "rct",
+   "subspecialty": "heart_failure",
+   "sample_size": 50,
+   "impact": 3,
+   "reason": "Open-label crossover trial in only 50 patients that missed its peak oxygen consumption co-primary endpoint and gained significance only on the echocardiographic global work index, a surrogate measure."
+  },
+  "43066664": {
+   "pmid": "43066664",
+   "cardiology_relevant": true,
+   "design": "observational",
+   "subspecialty": "imaging",
+   "sample_size": 28797,
+   "impact": 3,
+   "reason": "Development and multi-cohort validation of a deep learning echocardiographic marker of epicardial fat; strong diagnostic accuracy work with only associative, exploratory outcome data."
+  },
+  "43074161": {
+   "pmid": "43074161",
+   "cardiology_relevant": true,
+   "design": "observational",
+   "subspecialty": "heart_failure",
+   "sample_size": 603,
+   "impact": 3,
+   "reason": "Largest series of LVAD weaning for myocardial recovery with 91% one-year survival, but a single-arm cohort of highly selected young patients whose excellent outcomes cannot be separated from that selection."
+  },
+  "43085809": {
+   "pmid": "43085809",
+   "cardiology_relevant": false,
+   "design": "observational",
+   "subspecialty": "general",
+   "sample_size": 1365887,
+   "impact": 2,
+   "reason": "Nationwide Danish cohort on paternal preconception antidepressant use and offspring metabolic disease, a reproductive pharmacoepidemiology question outside cardiology practice."
+  },
+  "43071796": {
+   "pmid": "43071796",
+   "cardiology_relevant": true,
+   "design": "observational",
+   "subspecialty": "heart_failure",
+   "sample_size": 28,
+   "impact": 3,
+   "reason": "Mechanistic pressure-volume study in 28 patients suggesting sotatercept remodels the right ventricle independently of pulmonary vascular unloading; intriguing but small and exploratory."
+  },
+  "43070171": {
+   "pmid": "43070171",
+   "cardiology_relevant": true,
+   "design": "observational",
+   "subspecialty": "electrophysiology",
+   "sample_size": 293944,
+   "impact": 3,
+   "reason": "Post hoc Apple Heart Study analysis resting on only 929 notifications and self-reported, unadjudicated events over 5 to 14 months, so the striking odds ratios are hypothesis-generating."
+  },
+  "43072899": {
+   "pmid": "43072899",
+   "cardiology_relevant": true,
+   "design": "observational",
+   "subspecialty": "interventional",
+   "sample_size": 847,
+   "impact": 3,
+   "reason": "Registry analysis showing that curing the bleeding source before PCI did not prevent recurrent bleeding at the same site; counterintuitive but confounded by why targeted treatment was chosen."
+  },
+  "43072897": {
+   "pmid": "43072897",
+   "cardiology_relevant": true,
+   "design": "observational",
+   "subspecialty": "interventional",
+   "sample_size": 19106,
+   "impact": 3,
+   "reason": "Machine learning risk prediction models for ischaemic and bleeding events after PCI with externally validated areas under the curve near 0.71; prediction work that the authors say needs prospective evaluation."
+  },
+  "43070113": {
+   "pmid": "43070113",
+   "cardiology_relevant": true,
+   "design": "other",
+   "subspecialty": "heart_failure",
+   "sample_size": null,
+   "impact": 2,
+   "reason": "Rationale and design paper for the EASi trial programme of aldosterone synthase inhibition with SGLT2 inhibition; no results yet."
+  },
+  "43078289": {
+   "pmid": "43078289",
+   "cardiology_relevant": true,
+   "design": "observational",
+   "subspecialty": "electrophysiology",
+   "sample_size": 1611,
+   "impact": 3,
+   "reason": "Registry substudy showing pulsed field ablation complication rates and arrhythmia recurrence are similar in patients aged 75 and over; reassuring but observational with only 269 older patients."
+  },
+  "43070184": {
+   "pmid": "43070184",
+   "cardiology_relevant": true,
+   "design": "rct_secondary",
+   "subspecialty": "interventional",
+   "sample_size": 164,
+   "impact": 3,
+   "reason": "Prespecified subgroup of only 164 in-stent restenosis lesions from OCTIVUS; the large apparent advantage of OCT guidance rests on few events and the authors call it non-directive."
+  },
+  "43070118": {
+   "pmid": "43070118",
+   "cardiology_relevant": true,
+   "design": "observational",
+   "subspecialty": "heart_failure",
+   "sample_size": 3133,
+   "impact": 3,
+   "reason": "Registry analysis showing left atrial stiffness index predicts death and heart failure hospitalisation across phenotypes, but it adds only modestly beyond NT-proBNP and does not yet guide management."
+  },
+  "43069483": {
+   "pmid": "43069483",
+   "cardiology_relevant": true,
+   "design": "observational",
+   "subspecialty": "hypertension",
+   "sample_size": 3833,
+   "impact": 3,
+   "reason": "PESA imaging cohort linking elevated blood pressure to subclinical atherosclerosis burden and progression in people with SCORE2 under 5%; relevant to treatment thresholds but the endpoints are imaging, not events."
+  },
+  "43055715": {
+   "pmid": "43055715",
+   "cardiology_relevant": true,
+   "design": "observational",
+   "subspecialty": "electrophysiology",
+   "sample_size": 3637,
+   "impact": 3,
+   "reason": "Nationwide claims cohort suggesting anticoagulation can be stopped after successful ablation at CHA2DS2-VA 2 to 4, but confounding by indication is the obvious alternative explanation for fewer events in discontinuers."
+  },
+  "43075806": {
+   "pmid": "43075806",
+   "cardiology_relevant": true,
+   "design": "observational",
+   "subspecialty": "structural_valve",
+   "sample_size": 903,
+   "impact": 3,
+   "reason": "Multicentre registry refining haemodynamic risk stratification before transcatheter tricuspid intervention, with pulmonary vascular resistance above 5 Wood units marking a high-risk phenotype."
+  },
+  "43071834": {
+   "pmid": "43071834",
+   "cardiology_relevant": true,
+   "design": "observational",
+   "subspecialty": "imaging",
+   "sample_size": 722,
+   "impact": 3,
+   "reason": "Patient-level pooling of two natural history studies showing only thin-cap fibroatheromas carried excess 2-year target-lesion failure; prognostic imaging work with 33 total events."
+  },
+  "43070437": {
+   "pmid": "43070437",
+   "cardiology_relevant": true,
+   "design": "observational",
+   "subspecialty": "heart_failure",
+   "sample_size": 270,
+   "impact": 2,
+   "reason": "Exploratory unsupervised clustering of 34 cytokines in 270 patients with acute heart failure, externally projected onto a second cohort; mechanistically interesting but not actionable."
+  },
+  "43055087": {
+   "pmid": "43055087",
+   "cardiology_relevant": true,
+   "design": "observational",
+   "subspecialty": "congenital",
+   "sample_size": 447,
+   "impact": 3,
+   "reason": "Single-centre cohort quantifying the high incidence of atrial arrhythmia in adults with a systemic right ventricle and its risk factors, useful for surveillance in this uncommon population."
   }
  },
  "summaries": {},
