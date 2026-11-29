@@ -56,7 +56,11 @@
   "43070178",
   "43055692"
  ],
- "selected": [],
+ "selected": [
+  "43084787",
+  "43070203",
+  "43074159"
+ ],
  "triage": {
   "43084787": {
    "pmid": "43084787",
@@ -417,6 +421,114 @@
    "sample_size": 447,
    "impact": 3,
    "reason": "Single-centre cohort quantifying the high incidence of atrial arrhythmia in adults with a systemic right ventricle and its risk factors, useful for surveillance in this uncommon population."
+  },
+  "43066668": {
+   "pmid": "43066668",
+   "cardiology_relevant": true,
+   "design": "observational",
+   "subspecialty": "imaging",
+   "sample_size": 374,
+   "impact": 3,
+   "reason": "Cross-sectional PESA substudy of 374 asymptomatic adults correlating peripheral plaque volume with coronary plaque, including non-calcified plaque in 12% of those with a zero calcium score; associative and modest in size."
+  },
+  "43103603": {
+   "pmid": "43103603",
+   "cardiology_relevant": true,
+   "design": "observational",
+   "subspecialty": "heart_failure",
+   "sample_size": 17130,
+   "impact": 3,
+   "reason": "Large UNOS analysis documenting much lower angiography use in donation after circulatory death donors and deriving a donor coronary risk score that the authors concede has only modest discrimination."
+  },
+  "43102459": {
+   "pmid": "43102459",
+   "cardiology_relevant": true,
+   "design": "observational",
+   "subspecialty": "electrophysiology",
+   "sample_size": 287,
+   "impact": 3,
+   "reason": "Nationwide autopsy series implicating myocardial granulomatous inflammation rather than isolated fibrosis in sudden death from sarcoidosis; mechanistically informative but retrospective and coroner-selected."
+  },
+  "43097478": {
+   "pmid": "43097478",
+   "cardiology_relevant": true,
+   "design": "observational",
+   "subspecialty": "congenital",
+   "sample_size": 46,
+   "impact": 2,
+   "reason": "Retrospective multicentre series of only 46 adults with Fontan physiology receiving CPR, useful for counselling in a rare population but too small for firm prognostic estimates."
+  },
+  "43096490": {
+   "pmid": "43096490",
+   "cardiology_relevant": true,
+   "design": "observational",
+   "subspecialty": "imaging",
+   "sample_size": 66,
+   "impact": 3,
+   "reason": "Prospective diagnostic agreement study in 66 patients showing preparation-free 64Cu-DOTATATE PET matches 18F-FDG interpretation in cardiac sarcoidosis, without a true reference standard or outcome data."
+  },
+  "43083513": {
+   "pmid": "43083513",
+   "cardiology_relevant": true,
+   "design": "observational",
+   "subspecialty": "heart_failure",
+   "sample_size": 86,
+   "impact": 3,
+   "reason": "Registry study of 86 children with biopsy-proven myocarditis on ventricular assist support, linking cardiomyopathy gene variants to failure to recover; a plausible but small and exploratory genotype-outcome signal."
+  },
+  "43081678": {
+   "pmid": "43081678",
+   "cardiology_relevant": true,
+   "design": "observational",
+   "subspecialty": "heart_failure",
+   "sample_size": 26545,
+   "impact": 3,
+   "reason": "Registry analysis showing cardiac amyloidosis candidates carry higher continuous risk scores than their allocation status reflects and that both amyloidosis and hypertrophic cardiomyopathy depend on exceptions; a policy argument rather than a clinical result."
+  },
+  "43078293": {
+   "pmid": "43078293",
+   "cardiology_relevant": true,
+   "design": "observational",
+   "subspecialty": "electrophysiology",
+   "sample_size": 3755,
+   "impact": 2,
+   "reason": "Descriptive registry trend analysis of discharge prescribing for atrial arrhythmias in reproductive-age women, highlighting a guidance gap without outcome data."
+  },
+  "43070860": {
+   "pmid": "43070860",
+   "cardiology_relevant": true,
+   "design": "observational",
+   "subspecialty": "structural_valve",
+   "sample_size": 782,
+   "impact": 3,
+   "reason": "First head-to-head comparison of tricuspid edge-to-edge repair against valve replacement, but it harmonises two separate registries and the authors label the early mortality penalty hypothesis-generating."
+  },
+  "43070446": {
+   "pmid": "43070446",
+   "cardiology_relevant": true,
+   "design": "rct_secondary",
+   "subspecialty": "heart_failure",
+   "sample_size": 15357,
+   "impact": 2,
+   "reason": "Methodological proposal for preference-informed win statistics, re-analysing seven heart failure trials; the conclusions of five of seven were unchanged, so the contribution is to trial design rather than to practice."
+  },
+  "43070178": {
+   "pmid": "43070178",
+   "cardiology_relevant": true,
+   "design": "observational",
+   "subspecialty": "electrophysiology",
+   "sample_size": 57,
+   "impact": 2,
+   "reason": "Single-centre retrospective experience of 57 patients undergoing ECMO-supported ventricular arrhythmia ablation; descriptive, with mortality predictors resting on very wide confidence intervals."
+  },
+  "43055692": {
+   "pmid": "43055692",
+   "cardiology_relevant": true,
+   "design": "observational",
+   "subspecialty": "heart_failure",
+   "sample_size": 21989,
+   "impact": 2,
+   "reason": "Genome-wide methylation signatures separating heart failure phenotypes from healthy controls with an area under the curve of 0.97 to 0.98, a discovery-stage biomarker with no demonstrated incremental clinical use."
   }
  },
  "summaries": {},
