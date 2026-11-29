@@ -602,11 +602,48 @@
    ],
    "editorial_take": null,
    "practice_implications": "For paroxysmal atrial fibrillation, randomized evidence now supports pulsed field ablation as at least equivalent to thermal ablation with shorter procedures and fewer peri-procedural serious adverse events, and with the energy-specific hazards of phrenic nerve palsy and pulmonary vein stenosis absent. The efficacy case is specifically against the cryoballoon; against contemporary radiofrequency, recurrence was no different, so choice between those two can continue to rest on workflow, lab throughput and operator experience rather than expected freedom from arrhythmia. Longer follow-up, persistent atrial fibrillation populations and the unresolved question of peri-procedural cerebrovascular events remain outstanding."
+  },
+  "43074159": {
+   "bottom_line": "Extended follow-up (median 30.8 months) of the 300-patient randomized TRI-FR trial found that tricuspid edge-to-edge repair added to optimized medical therapy reduced the composite of first heart failure hospitalization, tricuspid surgery or cardiovascular death (HR 0.56, 95% CI 0.36 to 0.88; P=0.0109) and recurrent heart failure hospitalization (rate ratio 0.52, 95% CI 0.32 to 0.84; P=0.0073), with no difference in cardiovascular death or tricuspid surgery (HR 0.75, 95% CI 0.33 to 1.71; P=0.4911); this is the first randomized signal of event reduction with the therapy, but it comes from an unblinded trial whose original primary endpoint was symptomatic, so hospitalization-driven benefit should be read as supportive rather than definitive.",
+   "design": "Secondary analysis reporting extended follow-up of TRI-FR, a prospectively registered, multicenter, randomized trial (NCT04646811). Prespecified analyses used cause-specific Cox proportional-hazards models for time to first event and the Lin-Wei-Yang-Ying model for recurrent heart failure hospitalization, plus a 12-month landmark analysis. Blinding not reported in the material provided; the comparator is medical therapy alone, so the trial is open-label by design.",
+   "population": "300 patients with severe symptomatic isolated tricuspid regurgitation randomized at multiple centers: 152 to transcatheter edge-to-edge repair plus optimized medical therapy and 148 to optimized medical therapy alone. The 12-month landmark cohort comprised 276 patients alive and under follow-up at 12 months. Age, sex, right ventricular function, regurgitation etiology and baseline functional status not reported in the material provided.",
+   "intervention": "Transcatheter tricuspid edge-to-edge repair plus optimized medical therapy. Device, number of clips and procedural details not reported in the material provided.",
+   "comparison": "Optimized medical therapy alone.",
+   "outcomes": "Composite of first heart failure hospitalization, tricuspid surgery or cardiovascular death: hazard ratio 0.56 (95% CI, 0.36 to 0.88; P=0.0109), based on 81 patients with a first composite event. Cardiovascular death or tricuspid surgery: hazard ratio 0.75 (95% CI, 0.33 to 1.71; P=0.4911). Recurrent heart failure hospitalization (Lin-Wei-Yang-Ying model): rate ratio 0.52 (95% CI, 0.32 to 0.84; P=0.0073). In the 12-month landmark cohort (n=276): first composite event hazard ratio 0.40 (95% CI, 0.23 to 0.70; log-rank P=0.0009) and recurrent heart failure hospitalization rate ratio 0.44 (95% CI, 0.23 to 0.83; P=0.0120). The original trial's primary endpoint, a composite clinical score at 1 year, is not restated in the material provided.",
+   "key_results": [
+    "Median follow-up 30.8 months (75th percentile 41.0; maximum 56.4).",
+    "101 heart failure hospitalizations (17 fatal), 5 additional cardiovascular deaths and 11 tricuspid surgeries were recorded in total.",
+    "First composite event (heart failure hospitalization, tricuspid surgery or cardiovascular death) occurred in 81 patients: hazard ratio 0.56 (95% CI, 0.36 to 0.88; P=0.0109) favoring repair.",
+    "Cardiovascular death or tricuspid surgery alone: hazard ratio 0.75 (95% CI, 0.33 to 1.71; P=0.4911), not significant.",
+    "Recurrent heart failure hospitalization: Lin-Wei-Yang-Ying rate ratio 0.52 (95% CI, 0.32 to 0.84; P=0.0073).",
+    "12-month landmark cohort (n=276): first composite event hazard ratio 0.40 (95% CI, 0.23 to 0.70; log-rank P=0.0009); recurrent heart failure hospitalization rate ratio 0.44 (95% CI, 0.23 to 0.83; P=0.0120).",
+    "Severe or greater tricuspid regurgitation at the last core laboratory assessment: 6.77% with repair plus medical therapy versus 53.5% with medical therapy alone (P<0.0001).",
+    "Funding not reported in the material provided."
+   ],
+   "strengths": [
+    "Randomized comparison against optimized medical therapy, which is the design the field has lacked: almost all prior evidence that tricuspid intervention reduces events is registry-based and confounded by patient selection.",
+    "The analyses reported here were prespecified, and extended follow-up to a median of 30.8 months (maximum 56.4) is long enough for heart failure events to accrue in a population whose natural history is dominated by congestion.",
+    "Recurrent-event analysis with the Lin-Wei-Yang-Ying model uses all 101 hospitalizations rather than only the first, which is the statistically efficient and clinically honest way to quantify a congestion burden endpoint.",
+    "Core laboratory assessment of residual regurgitation documents that the mechanism worked (6.77% versus 53.5% severe or greater), linking the clinical effect to the intended anatomic one.",
+    "The 12-month landmark analysis addresses whether benefit continues after the period covered by the original symptomatic endpoint, and the effect was larger, not attenuated, in that cohort."
+   ],
+   "limitations": [
+    "This is a secondary analysis of extended follow-up, not the trial's primary endpoint; TRI-FR was powered for a composite clinical score at 1 year, so these event analyses were not the basis for its sample size and are inferentially supportive rather than confirmatory.",
+    "A device procedure cannot be compared blind against medical therapy alone, so heart failure hospitalization, which depends on clinician and patient decisions to admit, is open to ascertainment bias in favor of the treated arm; whether events were blindly adjudicated is not reported in the material provided.",
+    "Small trial with few hard events: only 81 patients had a first composite event, 5 additional cardiovascular deaths and 11 tricuspid surgeries, and the composite is therefore driven almost entirely by hospitalization.",
+    "Cardiovascular death or tricuspid surgery did not differ (HR 0.75, 95% CI 0.33 to 1.71), so there is no evidence here of a mortality benefit, and the confidence interval is wide enough to include meaningful harm.",
+    "Multiple endpoints, models and a landmark cohort were analysed without any stated multiplicity adjustment in the material provided; the landmark analysis also conditions on 12-month survival, which can exaggerate apparent treatment effect.",
+    "Baseline characteristics, right ventricular function, regurgitation etiology, crossover from medical therapy to intervention, and completeness of follow-up are not reported in the material provided, limiting judgement of generalizability.",
+    "Enrollment at experienced centers in a trial of isolated severe tricuspid regurgitation makes the procedural success and complication profile unlikely to transfer directly to lower-volume practice."
+   ],
+   "editorial_take": null,
+   "practice_implications": "TRI-FR strengthens the case for offering tricuspid edge-to-edge repair to patients with severe symptomatic isolated tricuspid regurgitation who remain congested on optimized medical therapy: beyond the symptomatic gains already shown at 1 year, extended randomized follow-up now shows roughly half the rate of heart failure hospitalization and a durable reduction in residual regurgitation. It does not demonstrate a survival benefit, and the open-label design leaves hospitalization-based endpoints vulnerable, so the intervention is best framed to patients as reducing congestion-driven admissions rather than prolonging life. Referral for assessment at an experienced valve center is reasonable in symptomatic patients with suitable anatomy; larger blinded-adjudication trials are still needed for mortality questions and for choosing between repair and replacement."
   }
  },
  "basis": {
   "43084787": "abstract",
-  "43070203": "abstract"
+  "43070203": "abstract",
+  "43074159": "abstract"
  },
  "candidates": [
   {
