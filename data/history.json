@@ -335,8 +335,34 @@
    "journal": "N Engl J Med",
    "title": "Blood-Pressure-Lowering Treatment across the Cardiovascular Risk Spectrum.",
    "url": "https://doi.org/10.1056/NEJMoa2607848"
+  },
+  "43115010": {
+   "digest": "2026-12-05",
+   "journal": "Eur Heart J",
+   "title": "Gestational weight gain and long-term cardiovascular risk.",
+   "url": "https://doi.org/10.1093/eurheartj/ehag989"
+  },
+  "43126528": {
+   "digest": "2026-12-05",
+   "journal": "BMJ",
+   "title": "Effect of long term exercise on arrhythmia burden in patients with non-permanent atrial fibrillation (NEXAF): randomised controlled trial.",
+   "url": "https://doi.org/10.1136/bmj-2026-091648"
+  },
+  "43130528": {
+   "digest": "2026-12-05",
+   "journal": "J Am Coll Cardiol",
+   "title": "Moderate Aortic Stenosis With At-Risk Features.",
+   "url": "https://doi.org/10.1016/j.jacc.2026.10.069"
+  },
+  "43134158": {
+   "digest": "2026-12-05",
+   "journal": "Europace",
+   "title": "Effects of lifestyle and risk factor management on new-onset or recurrent atrial fibrillation - A Meta-analysis by the EHRA Scientific Initiatives Committee.",
+   "url": "https://doi.org/10.1093/europace/euag346"
   }
  },
  "editorials": {},
- "guidelines": {}
+ "guidelines": {
+  "virtualremoteandhybridcardiacrehabilitationascientificstatementfromtheamericanheartassociation": "2026-12-05"
+ }
 }
