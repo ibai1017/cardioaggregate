@@ -484,10 +484,46 @@
    ],
    "editorial_take": null,
    "practice_implications": "This supports telling sedentary patients with paroxysmal or persistent AF that a structured year-long exercise programme modestly lowers device-measured AF burden on top of usual care, alongside the expected fitness gain \u2014 a reasonable addition to risk-factor management rather than a substitute for rate or rhythm control. Temper expectations about symptoms: AF-specific quality of life did not improve, so exercise should not be offered primarily to make patients feel better, and the trial says nothing about stroke, hospitalisation or the need for ablation."
+  },
+  "43134158": {
+   "bottom_line": "Pooling 61 randomised trials and 153,210 patients, lifestyle and risk-factor management cut new-onset AF by 15% (HR 0.85, 95% CI 0.77-0.94) and, when added to catheter ablation, cut AF recurrence by a third with no heterogeneity (HR 0.66, 95% CI 0.59-0.75, I2 = 0%); stroke or TIA was unaffected (HR 0.92, 95% CI 0.70-1.22).",
+   "design": "Systematic review and random-effects meta-analysis of randomised controlled trials by the EHRA Scientific Initiatives Committee, prospectively registered (PROSPERO CRD420261450670). PubMed and Embase were searched for RCTs targeting the HEAD2TOES risk factors; hazard ratios were pooled with restricted maximum likelihood estimation and Knapp-Hartung adjustment, and secondary prevention trials were stratified by whether catheter ablation was part of the study design.",
+   "population": "61 trials comprising 153,210 patients, of which 53 trials contributed to the quantitative synthesis. Trials addressed either primary prevention (patients without AF) or secondary prevention (patients with AF, with or without ablation). Patient-level characteristics, age distribution and AF type across the included trials are not reported in the abstract.",
+   "intervention": "Lifestyle and risk-factor management directed at the HEAD2TOES targets: heart failure, exercise, arterial hypertension, diabetes, tobacco, obesity, ethanol and sleep apnoea. Both lifestyle/comprehensive programmes and pharmacological or device-based risk-factor treatment were included and both were reported effective.",
+   "comparison": "The control arm of each randomised trial, i.e. usual care or no risk-factor intervention. Specific comparators are not detailed in the abstract.",
+   "outcomes": "Primary outcome was new-onset or recurrent AF. Primary prevention: new-onset AF HR 0.85 (95% CI 0.77-0.94). Secondary prevention without ablation: AF recurrence HR 0.84 (95% CI 0.73-0.96). Lifestyle and risk-factor management added to ablation: AF recurrence HR 0.66 (95% CI 0.59-0.75, I2 = 0%). Secondary outcomes included cardiovascular outcomes, quality of life and the targeted risk factors; of these, only stroke or transient ischaemic attack is reported, HR 0.92 (95% CI 0.70-1.22). No P values are reported in the abstract.",
+   "key_results": [
+    "Primary prevention: new-onset AF reduced, HR 0.85 (95% CI 0.77-0.94), an effect the authors attribute mainly to pharmacological treatment of heart failure and arterial hypertension rather than to lifestyle change.",
+    "Secondary prevention in non-ablation trials: AF recurrence HR 0.84 (95% CI 0.73-0.96).",
+    "Risk-factor management on top of catheter ablation: AF recurrence HR 0.66 (95% CI 0.59-0.75) with I2 = 0%, the most consistent signal in the analysis.",
+    "Stroke or transient ischaemic attack: HR 0.92 (95% CI 0.70-1.22) \u2014 no detectable effect, with a confidence interval wide enough to include both meaningful benefit and modest harm.",
+    "Both lifestyle/comprehensive interventions and pharmacological or device-based interventions were effective in secondary prevention.",
+    "61 trials and 153,210 patients identified; 53 trials entered the quantitative synthesis, so 8 trials contributed no pooled data."
+   ],
+   "strengths": [
+    "Restricted to randomised controlled trials, so the pooled estimates are not vulnerable to the confounding by health behaviour that undermines observational work in this area.",
+    "Prospectively registered protocol (PROSPERO CRD420261450670) and a large evidence base of 61 trials and 153,210 patients, the first attempt to quantify the collective effect of risk-factor management on AF.",
+    "Appropriate statistical handling: random-effects pooling with restricted maximum likelihood and Knapp-Hartung adjustment, which widens confidence intervals honestly when trials are few or heterogeneous.",
+    "Clinically useful stratification by whether ablation was part of the design, which separates the question 'does risk-factor management replace ablation' from 'does it add to ablation'.",
+    "The ablation-adjunct estimate has I2 = 0%, meaning the trials agree closely, and it is the subgroup most directly relevant to EP practice.",
+    "Negative secondary findings are reported rather than buried, including the null result for stroke or TIA."
+   ],
+   "limitations": [
+    "The HEAD2TOES umbrella pools biologically very different interventions, from weight loss and alcohol reduction to heart failure drugs and CPAP; a single pooled hazard ratio across them is hard to translate into one prescription, and the primary prevention signal is explicitly driven by heart failure and hypertension pharmacotherapy rather than lifestyle change.",
+    "AF ascertainment almost certainly varied across trials (symptoms, intermittent ECG, implanted devices) and no information is given on how recurrence was defined or monitored; detection intensity strongly influences measured recurrence.",
+    "Most component trials of lifestyle interventions cannot blind participants, so patient-reported and partly behaviour-dependent outcomes are open to bias.",
+    "Only 53 of 61 trials contributed to the quantitative synthesis and the reason for excluding the rest is not reported, raising the possibility of selective pooling.",
+    "No effect was seen on stroke or TIA and no other cardiovascular endpoint is reported, so the analysis demonstrates less arrhythmia, not better clinical outcomes; the authors concede this.",
+    "Quality of life and the targeted risk-factor outcomes were listed as secondary endpoints but no results for them appear in the abstract, and no risk-of-bias, GRADE certainty, publication-bias assessment or funding statement is reported.",
+    "Multiplicity is unaddressed across the several subgroup comparisons, and P values are not given."
+   ],
+   "editorial_take": null,
+   "practice_implications": "This is the clearest quantitative backing yet for treating risk factors as part of rhythm management rather than as general health advice: in patients going to ablation, adding structured risk-factor management is associated with a third fewer recurrences, with unusually consistent results across trials, so it belongs in the pre- and post-ablation pathway. For primary prevention the message is more specific than 'lifestyle matters' \u2014 the benefit traced largely to treating heart failure and hypertension, which argues for optimising those drugs in patients at risk of AF. Do not extend this to stroke prevention: there was no effect on stroke or TIA, so anticoagulation decisions remain governed by CHA2DS2-VASc, not by how well risk factors are controlled."
   }
  },
  "basis": {
-  "43126528": "abstract"
+  "43126528": "abstract",
+  "43134158": "abstract"
  },
  "candidates": [
   {
