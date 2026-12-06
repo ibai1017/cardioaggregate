@@ -4749,5 +4749,10 @@
   "43109217": "statement"
  },
  "guideline_also_in": {},
- "guideline_notes": {}
+ "guideline_notes": {
+  "43109217": {
+   "pmid": "43109217",
+   "summary": "This AHA scientific statement updates the 2019 home-based cardiac rehabilitation statement and replaces that terminology with three defined models: virtual CR (synchronous real-time audio and video), remote CR (asynchronous data exchange with independently performed exercise, including audio-only telephone sessions), and hybrid CR (a combination such as in-person plus virtual sessions). It notes that home-based delivery is now recommended as an alternative for people who cannot fully participate in a facility-based program, and that newer studies have extended the evidence to higher-risk patients such as those with heart failure, to more diverse populations, and to longer-term outcomes. Taken together, the statement concludes that virtual, remote, and hybrid CR delivered within a medically supervised program are safe and improve functional capacity and quality of life comparably to in-person CR and are superior to no CR, while flagging unresolved questions about long-term efficacy, cost-effectiveness, which patients suit which model, and optimal program characteristics."
+  }
+ }
 }
