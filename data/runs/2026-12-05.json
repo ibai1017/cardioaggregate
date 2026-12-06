@@ -452,8 +452,43 @@
    "reason": "UNOS analysis of 17,130 transplants showing donor angiography is used half as often in DCD donors and deriving a donor CAD score that tracks post-transplant coronary disease, though discrimination is only modest."
   }
  },
- "summaries": {},
- "basis": {},
+ "summaries": {
+  "43126528": {
+   "bottom_line": "In 295 inactive patients with paroxysmal or persistent atrial fibrillation, a 12-month supervised plus e-health exercise programme reduced device-measured AF burden (mean 3.9% vs 7.1%; adjusted mean difference 3.4 percentage points, 95% CI 0.6 to 6.2, P=0.016) but produced no improvement in AF-specific quality of life (adjusted mean difference 1.2 points, 95% CI -1.8 to 4.2, P=0.43).",
+   "design": "Multicentre, open randomised controlled trial with two co-primary endpoints, conducted at university and local hospitals in Norway (ClinicalTrials.gov NCT05164718). Blinding of participants and treating clinicians is not feasible for an exercise intervention and is not reported.",
+   "population": "295 patients aged 18-80 years with paroxysmal or persistent (non-permanent) atrial fibrillation who were sedentary at entry, reporting fewer than 150 minutes of moderate intensity or fewer than 75 minutes of vigorous intensity physical activity over the preceding three months. Baseline characteristics beyond these entry criteria are not reported in the abstract.",
+   "intervention": "Twelve months of a combined supervised and e-health based exercise programme in addition to usual care (n=147). Session frequency, intensity targets and the e-health platform are not reported.",
+   "comparison": "Usual care alone for 12 months (n=148).",
+   "outcomes": "Two primary endpoints at 12 months: total atrial fibrillation burden, defined as percentage of time in atrial fibrillation measured by insertable cardiac monitor (exercise 3.9% mean, median 0.22%; usual care 7.1% mean, median 0.52%; adjusted mean difference 3.4 percentage points, 95% CI 0.6 to 6.2, P=0.016), and the overall Atrial Fibrillation Effect on Quality of Life (AFEQT) score (adjusted mean difference 1.2 points, 95% CI -1.8 to 4.2, P=0.43). Whether the two co-primary endpoints were tested with any multiplicity adjustment is not reported.",
+   "key_results": [
+    "AF burden over the 12-month intervention: mean 3.9% (median 0.22%) with exercise versus mean 7.1% (median 0.52%) with usual care; adjusted mean difference 3.4 percentage points (95% CI 0.6 to 6.2), P=0.016.",
+    "AFEQT overall score improved in both arms from baseline to 12 months with no between-group difference: adjusted mean difference 1.2 points (95% CI -1.8 to 4.2), P=0.43.",
+    "Peak oxygen uptake rose in the exercise arm versus usual care by 2.1 mL/kg/min (95% CI 1.2 to 2.9), P<0.001, confirming the intervention delivered a real training effect.",
+    "Randomisation: 147 to exercise, 148 to usual care, 295 in total. Hard clinical endpoints such as stroke, hospitalisation, ablation or mortality are not reported in the abstract."
+   ],
+   "strengths": [
+    "Randomised, multicentre design addressing a question patients with AF ask routinely and that has previously rested on small or observational studies.",
+    "AF burden was measured continuously with insertable cardiac monitors rather than by intermittent ECG or symptoms, which removes detection bias from the primary arrhythmia endpoint and is the main methodological advance here.",
+    "Objective confirmation that the intervention worked physiologically, with a 2.1 mL/kg/min (95% CI 1.2 to 2.9) gain in peak oxygen uptake, so a null arrhythmia result could not have been dismissed as non-adherence.",
+    "A full 12 months of intervention and follow-up, longer than most exercise trials in AF.",
+    "Enrolment restricted to sedentary patients, the group in whom an exercise prescription is actually being considered."
+   ],
+   "limitations": [
+    "Open-label by necessity: patients and clinicians knew allocation, which matters for the patient-reported AFEQT co-primary endpoint and for any behaviour change in usual care.",
+    "The reported between-group difference in AF burden is driven by the means, while the medians (0.22% vs 0.52%) are very low in both arms; with a markedly skewed distribution, a difference of 3.4 percentage points may reflect a minority of patients with high burden, and the clinical meaning of the shift at the individual level is uncertain.",
+    "Confidence interval for the primary AF burden result is wide and close to the null (0.6 to 6.2 percentage points), so the effect size is imprecise.",
+    "AF burden is a surrogate: no stroke, heart failure, hospitalisation, ablation or mortality outcomes are reported in the abstract, and the trial is far too small for them.",
+    "The co-primary quality-of-life endpoint was flatly negative, so the trial did not meet both of its primary endpoints; multiplicity handling across the two co-primary endpoints is not reported.",
+    "Single-country (Norway) trial in patients aged 18-80, limiting generalisability to older, more comorbid, or less resourced populations; the supervised component also requires infrastructure many centres lack.",
+    "Adverse events, adherence rates, funding source and the proportion of patients on antiarrhythmic drugs or undergoing ablation during follow-up are not reported in the abstract."
+   ],
+   "editorial_take": null,
+   "practice_implications": "This supports telling sedentary patients with paroxysmal or persistent AF that a structured year-long exercise programme modestly lowers device-measured AF burden on top of usual care, alongside the expected fitness gain \u2014 a reasonable addition to risk-factor management rather than a substitute for rate or rhythm control. Temper expectations about symptoms: AF-specific quality of life did not improve, so exercise should not be offered primarily to make patients feel better, and the trial says nothing about stroke, hospitalisation or the need for ablation."
+  }
+ },
+ "basis": {
+  "43126528": "abstract"
+ },
  "candidates": [
   {
    "pmid": "43140225",
