@@ -555,12 +555,49 @@
    ],
    "editorial_take": null,
    "practice_implications": "Practically, a patient with moderate AS plus any of symptoms, ejection fraction <60%, grade 2 or worse diastolic dysfunction, low stroke volume index, atrial fibrillation or raised natriuretic peptides should not be filed under routine 1-to-2-year surveillance: their 2-year mortality and heart failure risk are roughly double, and nearly four in five such patients fall into this group. The actionable step today is tighter follow-up and aggressive treatment of the comorbidities those features represent \u2014 heart failure therapy, rhythm management, blood pressure \u2014 not earlier valve intervention, since progression to severe AS was no faster and this dataset cannot show that replacing the valve changes the outcome. Treat it as the epidemiological groundwork for PROGRESS and similar trials and wait for their randomised results before extending TAVR to moderate AS."
+  },
+  "43115010": {
+   "bottom_line": "Among 540,498 Swedish nulliparous women followed a median 24.7 years, high gestational weight gain predicted later cardiovascular disease in a graded fashion (HR 1.17, 95% CI 1.15-1.19 for z-score >1 to <2; HR 1.40, 95% CI 1.34-1.45 for z-score >=2 versus -1 to 1), and the association persisted in full-sibling analyses; women with pre-pregnancy obesity plus the highest gestational weight gain had more than double the risk (HR 2.18, 95% CI 1.83-2.60).",
+   "design": "Nationwide population-based register cohort study with a within-family (full sibling) comparison to account for shared familial and genetic factors. Hazard ratios were estimated with Cox proportional hazards models; gestational weight gain was standardised for gestational age using the Swedish gestational weight gain chart. Observational throughout \u2014 no randomisation, no blinding; the sibling design is the study's main defence against confounding.",
+   "population": "540,498 nulliparous Swedish women with a live singleton birth between 1982 and 2014, followed through 2023 (median follow-up 24.7 years). Age at delivery, baseline cardiovascular risk factors and the size of the sibling subcohort are not reported in the abstract.",
+   "intervention": "Exposure was gestational weight gain, computed from early-pregnancy and delivery weights and expressed as a gestational-age-standardised z-score. Categories reported were z-score >1 to <2 and z-score >=2, with low gestational weight gain also examined.",
+   "comparison": "Women with gestational weight gain z-scores of -1 to 1 (the reference). For the joint analysis the reference was normal pre-pregnancy BMI together with a gestational weight gain z-score of -1 to 1.",
+   "outcomes": "Incident cardiovascular disease overall and by subtype. 129,607 women (24.0%) developed CVD over a median 24.7 years. Versus z-score -1 to 1: HR 1.17 (95% CI 1.15-1.19) for z-score >1 to <2 and HR 1.40 (95% CI 1.34-1.45) for z-score >=2. Versus normal pre-pregnancy BMI with z-score -1 to 1: obesity with z-score >1 to <2 gave HR 1.85 (95% CI 1.74-1.98) and obesity with z-score >=2 gave HR 2.18 (95% CI 1.83-2.60). Associations persisted in full sibling analyses and across CVD subtypes; low gestational weight gain was also associated with several CVD subtypes. No P values and no subtype-specific or sibling-analysis effect estimates are reported in the abstract.",
+   "key_results": [
+    "Clear dose-response: HR 1.17 (95% CI 1.15-1.19) at gestational weight gain z-score >1 to <2 rising to 1.40 (95% CI 1.34-1.45) at z-score >=2, with very narrow confidence intervals.",
+    "The association survived full-sibling analysis, meaning it is not explained by shared genetics or family environment \u2014 the methodological point that distinguishes this from earlier work. Numerical sibling estimates are not reported in the abstract.",
+    "Pre-pregnancy obesity and high gestational weight gain compound: HR 1.85 (95% CI 1.74-1.98) and 2.18 (95% CI 1.83-2.60) versus normal BMI with normal gain, so the two exposures are additive rather than one subsuming the other.",
+    "High gestational weight gain in the first pregnancy was more closely related to cardiovascular risk than in the second pregnancy (no effect estimates reported).",
+    "Low gestational weight gain was also associated with several cardiovascular subtypes, i.e. the relationship is not simply monotonic \u2014 the extremes in both directions carry risk.",
+    "Very large absolute event base: 129,607 cardiovascular events (24.0% of the cohort) over a median 24.7 years."
+   ],
+   "strengths": [
+    "Exceptional scale and duration: more than half a million women, 129,607 events and a median 24.7 years of follow-up, with essentially complete outcome capture through Swedish national registers and minimal loss to follow-up.",
+    "Weights were measured in early pregnancy and at delivery rather than self-reported or recalled, so the exposure is relatively free of recall bias, and standardising for gestational age avoids the classic confounding of total weight gain by pregnancy duration.",
+    "The full-sibling design is the key strength: comparing pregnancies in sisters removes shared genetic and early-life environmental confounding that no amount of covariate adjustment in an unrelated cohort can address, and the association held.",
+    "Restriction to nulliparous women with singleton live births gives a clean, homogeneous exposure window.",
+    "The joint BMI-and-gain analysis answers the obvious clinical objection \u2014 that gestational weight gain is merely a proxy for pre-existing obesity \u2014 and shows an independent gradient.",
+    "Precision is high and the dose-response gradient across categories strengthens causal plausibility."
+   ],
+   "limitations": [
+    "Observational: residual confounding by smoking, socioeconomic position, diet, physical activity, gestational diabetes and hypertensive disorders of pregnancy remains possible, and the abstract does not state which covariates entered the Cox models. Sibling analyses control shared but not individual-specific confounders.",
+    "The hazard ratios are modest (1.17 and 1.40) and, with 540,498 women, extremely narrow confidence intervals reflect precision rather than magnitude; at an individual level this shifts risk only slightly.",
+    "'Cardiovascular disease' as a composite spanning 1982-2023 depends on register diagnostic codes whose definitions and ascertainment changed across four decades; subtype-specific estimates are not reported, so which components drive the signal is unknown.",
+    "Low gestational weight gain was also associated with several cardiovascular subtypes, which hints at confounding by illness, smoking or socioeconomic deprivation rather than a clean effect of weight gain itself.",
+    "The finding that first-pregnancy gain matters more than second-pregnancy gain is reported without effect estimates and is hard to interpret mechanistically; it may reflect differences in who has a second pregnancy.",
+    "A Swedish, overwhelmingly white European cohort with universal antenatal care \u2014 generalisability to other populations and health systems is uncertain.",
+    "No intermediate measurements: whether post-partum weight retention, rather than gestational gain per se, mediates the association cannot be addressed, and this matters directly for whether intervening during pregnancy would help.",
+    "Multiplicity is unaddressed across the many subtype and subgroup comparisons, and no funding or conflict-of-interest statement is reported in the abstract."
+   ],
+   "editorial_take": null,
+   "practice_implications": "This adds obstetric history to the list of things worth asking about when assessing a woman's cardiovascular risk: high gestational weight gain, especially in a first pregnancy and especially on top of pre-pregnancy obesity, marks a group with up to roughly double the long-term cardiovascular risk and is already recorded in most antenatal notes. The practical use is risk identification and a lower threshold for risk-factor screening decades later \u2014 not a new treatment target, since this cohort cannot show that limiting gestational weight gain reduces later events. Standard risk calculators do not capture it, so treat it as a qualitative risk modifier that prompts earlier attention to blood pressure, lipids and glycaemia, and keep in mind that very low gestational weight gain also tracked with some cardiovascular subtypes, so the message is not simply 'less gain is better'."
   }
  },
  "basis": {
   "43126528": "abstract",
   "43134158": "abstract",
-  "43130528": "abstract"
+  "43130528": "abstract",
+  "43115010": "abstract"
  },
  "candidates": [
   {
