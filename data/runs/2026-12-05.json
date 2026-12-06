@@ -49,7 +49,188 @@
   "43103603"
  ],
  "selected": [],
- "triage": {},
+ "triage": {
+  "43130528": {
+   "pmid": "43130528",
+   "cardiology_relevant": true,
+   "design": "observational",
+   "subspecialty": "structural_valve",
+   "sample_size": 53994,
+   "impact": 4,
+   "reason": "Very large real-world registry showing most moderate AS patients carry at-risk features with 2-fold higher 2-year mortality and HF hospitalization, reframing surveillance and risk stratification."
+  },
+  "43139048": {
+   "pmid": "43139048",
+   "cardiology_relevant": false,
+   "design": "rct",
+   "subspecialty": "general",
+   "sample_size": 399,
+   "impact": 1,
+   "reason": "Phase 3 oncology trial of an EGFR antibody-drug conjugate in NSCLC with no cardiovascular content."
+  },
+  "43130039": {
+   "pmid": "43130039",
+   "cardiology_relevant": true,
+   "design": "meta_analysis",
+   "subspecialty": "hypertension",
+   "sample_size": 16736,
+   "impact": 3,
+   "reason": "Cochrane meta-analysis of 22 RCTs finds community health worker-led hypertension care may modestly lower blood pressure, but all key findings are low or very low certainty."
+  },
+  "43126528": {
+   "pmid": "43126528",
+   "cardiology_relevant": true,
+   "design": "rct",
+   "subspecialty": "electrophysiology",
+   "sample_size": 295,
+   "impact": 4,
+   "reason": "Multicentre randomised trial with implanted monitors showing a 12-month exercise programme lowers AF burden, answering a common question patients with paroxysmal or persistent AF ask."
+  },
+  "43123573": {
+   "pmid": "43123573",
+   "cardiology_relevant": true,
+   "design": "rct",
+   "subspecialty": "structural_valve",
+   "sample_size": 191,
+   "impact": 3,
+   "reason": "Single-centre placebo-controlled trial is cleanly negative but its primary endpoint is CT-measured LV mass regression, an imaging surrogate rather than a clinical outcome."
+  },
+  "43109217": {
+   "pmid": "43109217",
+   "cardiology_relevant": true,
+   "design": "other",
+   "subspecialty": "prevention_lipids",
+   "sample_size": null,
+   "impact": 3,
+   "reason": "AHA scientific statement updating terminology and evidence for virtual, remote and hybrid cardiac rehabilitation; useful practice framing but presents no new data."
+  },
+  "43134158": {
+   "pmid": "43134158",
+   "cardiology_relevant": true,
+   "design": "meta_analysis",
+   "subspecialty": "electrophysiology",
+   "sample_size": 153210,
+   "impact": 4,
+   "reason": "Meta-analysis of 61 trials and 153,210 patients quantifies that lifestyle and risk-factor management reduces new-onset and recurrent AF, including a clear added benefit on top of ablation with no heterogeneity."
+  },
+  "43131128": {
+   "pmid": "43131128",
+   "cardiology_relevant": true,
+   "design": "observational",
+   "subspecialty": "prevention_lipids",
+   "sample_size": 1800000,
+   "impact": 2,
+   "reason": "Large Mendelian randomisation and polygenic score analysis supports an independent protective effect of fat-free mass, but the evidence is aetiological and does not alter current prevention practice."
+  },
+  "43116461": {
+   "pmid": "43116461",
+   "cardiology_relevant": true,
+   "design": "rct_secondary",
+   "subspecialty": "heart_failure",
+   "sample_size": 11256,
+   "impact": 2,
+   "reason": "Post hoc analysis of a single KCCQ item across PARADIGM-HF and PARAGON-HF showing a small improvement in patient-reported intimate relationships; incremental and does not change the trials' message."
+  },
+  "43130531": {
+   "pmid": "43130531",
+   "cardiology_relevant": true,
+   "design": "meta_analysis",
+   "subspecialty": "heart_failure",
+   "sample_size": 97113,
+   "impact": 3,
+   "reason": "Meta-regression of 23 trials documents falling mortality in HFrEF but rising non-cardiovascular mortality in HFpEF, a solid observation about trial populations rather than a change in treatment."
+  },
+  "43131108": {
+   "pmid": "43131108",
+   "cardiology_relevant": true,
+   "design": "observational",
+   "subspecialty": "congenital",
+   "sample_size": 1770262,
+   "impact": 3,
+   "reason": "French nationwide data show heart failure in adult congenital heart disease occurs decades earlier with 25.8% in-hospital mortality and better survival in dedicated ACHD centres, though the design is administrative and confounded."
+  },
+  "43123709": {
+   "pmid": "43123709",
+   "cardiology_relevant": true,
+   "design": "other",
+   "subspecialty": "prevention_lipids",
+   "sample_size": null,
+   "impact": 2,
+   "reason": "Narrative review arguing resting heart rate outperforms BMI for risk prediction; thought-provoking but it generates no new data and the authors concede outcome trials are lacking."
+  },
+  "43114010": {
+   "pmid": "43114010",
+   "cardiology_relevant": true,
+   "design": "rct_secondary",
+   "subspecialty": "heart_failure",
+   "sample_size": 1069,
+   "impact": 2,
+   "reason": "STRONG-HF post hoc analysis showing rapid up-titration works across BMI tertiles with no treatment-by-BMI interaction, reassuring but consistent with the main trial result."
+  },
+  "43109204": {
+   "pmid": "43109204",
+   "cardiology_relevant": true,
+   "design": "other",
+   "subspecialty": "general",
+   "sample_size": null,
+   "impact": 1,
+   "reason": "Narrative review of sleep health and dementia risk; the cardiovascular link is confined to untested vascular mechanisms and it is niche for a practising cardiologist."
+  },
+  "43109196": {
+   "pmid": "43109196",
+   "cardiology_relevant": true,
+   "design": "rct",
+   "subspecialty": "heart_failure",
+   "sample_size": 58,
+   "impact": 2,
+   "reason": "Small 58-patient randomised study whose prespecified phenotype-by-training interaction was null, with peak oxygen uptake as the only endpoint."
+  },
+  "43131110": {
+   "pmid": "43131110",
+   "cardiology_relevant": true,
+   "design": "observational",
+   "subspecialty": "heart_failure",
+   "sample_size": 37523,
+   "impact": 3,
+   "reason": "Thirty-year prospective Italian registry of 37,523 patients documenting an ageing, more comorbid HF population with falling cardiovascular mortality and rising non-HF hospitalisation; informative descriptive trends."
+  },
+  "43131011": {
+   "pmid": "43131011",
+   "cardiology_relevant": true,
+   "design": "rct_secondary",
+   "subspecialty": "thrombosis_vascular",
+   "sample_size": null,
+   "impact": 2,
+   "reason": "Secondary analysis of the BASIS trial of intracranial angioplasty, but no abstract text was provided so neither the result nor its clinical consequence can be judged."
+  },
+  "43117741": {
+   "pmid": "43117741",
+   "cardiology_relevant": true,
+   "design": "observational",
+   "subspecialty": "thrombosis_vascular",
+   "sample_size": 4689,
+   "impact": 3,
+   "reason": "Three large PAH registries show about half of treated patients would have been trial-ineligible yet respond similarly, a solid argument for less restrictive entry criteria."
+  },
+  "43140225": {
+   "pmid": "43140225",
+   "cardiology_relevant": true,
+   "design": "rct_secondary",
+   "subspecialty": "thrombosis_vascular",
+   "sample_size": 1040,
+   "impact": 3,
+   "reason": "EPIC-CAD age-stratified secondary analysis favouring edoxaban monotherapy in AF with stable CAD across age groups, clinically useful but the age interaction was not significant (P = 0.21)."
+  },
+  "43131121": {
+   "pmid": "43131121",
+   "cardiology_relevant": true,
+   "design": "other",
+   "subspecialty": "general",
+   "sample_size": null,
+   "impact": 2,
+   "reason": "Scientific statement on methodology for interventional trials in rare cardiovascular disease; relevant mainly to investigators rather than to weekly clinical practice."
+  }
+ },
  "summaries": {},
  "basis": {},
  "candidates": [
