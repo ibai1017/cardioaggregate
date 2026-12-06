@@ -48,7 +48,12 @@
   "43109731",
   "43103603"
  ],
- "selected": [],
+ "selected": [
+  "43126528",
+  "43134158",
+  "43130528",
+  "43115010"
+ ],
  "triage": {
   "43130528": {
    "pmid": "43130528",
@@ -409,6 +414,42 @@
    "sample_size": null,
    "impact": 2,
    "reason": "ISHLT special interest group roadmap for adult congenital heart disease heart failure care, focused on workforce, registries and infrastructure rather than clinical data."
+  },
+  "43131162": {
+   "pmid": "43131162",
+   "cardiology_relevant": true,
+   "design": "observational",
+   "subspecialty": "heart_failure",
+   "sample_size": 23991,
+   "impact": 2,
+   "reason": "Health services analysis showing 15-fold between-facility variation in specialist palliative care for advanced heart failure in the VA, mostly unexplained by case mix; a quality-improvement signal rather than a clinical finding."
+  },
+  "43122377": {
+   "pmid": "43122377",
+   "cardiology_relevant": true,
+   "design": "observational",
+   "subspecialty": "imaging",
+   "sample_size": 56,
+   "impact": 2,
+   "reason": "Small retrospective diagnostic agreement study of CCTA versus OCT for stent sizing in 56 patients, with weak and largely exploratory associations with stent expansion."
+  },
+  "43109731": {
+   "pmid": "43109731",
+   "cardiology_relevant": true,
+   "design": "observational",
+   "subspecialty": "prevention_lipids",
+   "sample_size": null,
+   "impact": 2,
+   "reason": "Registry analysis confirming that patients with lupus carry more atherosclerotic disease yet receive fewer statins; an important care gap but the abstract reports no effect estimates or cohort sizes."
+  },
+  "43103603": {
+   "pmid": "43103603",
+   "cardiology_relevant": true,
+   "design": "observational",
+   "subspecialty": "heart_failure",
+   "sample_size": 17130,
+   "impact": 3,
+   "reason": "UNOS analysis of 17,130 transplants showing donor angiography is used half as often in DCD donors and deriving a donor CAD score that tracks post-transplant coronary disease, though discrimination is only modest."
   }
  },
  "summaries": {},
