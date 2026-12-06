@@ -229,6 +229,186 @@
    "sample_size": null,
    "impact": 2,
    "reason": "Scientific statement on methodology for interventional trials in rare cardiovascular disease; relevant mainly to investigators rather than to weekly clinical practice."
+  },
+  "43115010": {
+   "pmid": "43115010",
+   "cardiology_relevant": true,
+   "design": "observational",
+   "subspecialty": "prevention_lipids",
+   "sample_size": 540498,
+   "impact": 4,
+   "reason": "Nationwide cohort of 540,498 women followed a median 24.7 years shows high gestational weight gain independently raises later cardiovascular risk and survives full-sibling analysis, establishing pregnancy as a usable long-term risk window."
+  },
+  "43115008": {
+   "pmid": "43115008",
+   "cardiology_relevant": true,
+   "design": "observational",
+   "subspecialty": "thrombosis_vascular",
+   "sample_size": 30,
+   "impact": 2,
+   "reason": "Elegant 30-patient invasive physiology study localising sotatercept's effect to the downstream pulmonary vasculature, but mechanistic and limited to haemodynamic surrogates."
+  },
+  "43112585": {
+   "pmid": "43112585",
+   "cardiology_relevant": true,
+   "design": "observational",
+   "subspecialty": "prevention_lipids",
+   "sample_size": 81598,
+   "impact": 3,
+   "reason": "Large 28-year cohort with repeated intake assessment, but the internally discordant findings (both moderate drinking and never drinking associated with lower mortality) leave the moderate-alcohol question unresolved."
+  },
+  "43139314": {
+   "pmid": "43139314",
+   "cardiology_relevant": true,
+   "design": "observational",
+   "subspecialty": "electrophysiology",
+   "sample_size": 401554,
+   "impact": 2,
+   "reason": "UK Biobank analysis linking metabolic fatty liver disease to incident bradyarrhythmia; a large but purely associative finding with no implication for current management."
+  },
+  "43112368": {
+   "pmid": "43112368",
+   "cardiology_relevant": true,
+   "design": "observational",
+   "subspecialty": "thrombosis_vascular",
+   "sample_size": 26046,
+   "impact": 3,
+   "reason": "Multi-state analysis of 26,046 newly diagnosed AF patients quantifying that major bleeding outnumbers stroke and that mortality after either event is three to six times higher; useful real-world framing of competing risks."
+  },
+  "43111299": {
+   "pmid": "43111299",
+   "cardiology_relevant": true,
+   "design": "observational",
+   "subspecialty": "heart_failure",
+   "sample_size": 1852,
+   "impact": 3,
+   "reason": "Propensity-matched target trial emulation suggesting finerenone beats spironolactone in non-diabetic CKD, though effect sizes this large in EHR data raise concern for residual confounding."
+  },
+  "43132203": {
+   "pmid": "43132203",
+   "cardiology_relevant": true,
+   "design": "observational",
+   "subspecialty": "electrophysiology",
+   "sample_size": 1398,
+   "impact": 2,
+   "reason": "Large CT mapping study quantifying conduction system anatomic and fluoroscopic variability; informative for navigation research but it changes no current implant practice."
+  },
+  "43131161": {
+   "pmid": "43131161",
+   "cardiology_relevant": true,
+   "design": "rct_secondary",
+   "subspecialty": "heart_failure",
+   "sample_size": 3222,
+   "impact": 2,
+   "reason": "TOPCAT secondary analysis showing the NAFLD fibrosis score carries modest prognostic value in HFpEF with a supporting proteomic signature; hypothesis-generating rather than actionable."
+  },
+  "43111311": {
+   "pmid": "43111311",
+   "cardiology_relevant": true,
+   "design": "rct_secondary",
+   "subspecialty": "heart_failure",
+   "sample_size": 5639,
+   "impact": 3,
+   "reason": "PARADIGM-HF analysis showing sacubitril/valsartan works regardless of CRT eligibility and that 26.8% of eligible patients lose eligibility within a year, supporting medical optimisation before device referral."
+  },
+  "43137521": {
+   "pmid": "43137521",
+   "cardiology_relevant": true,
+   "design": "observational",
+   "subspecialty": "electrophysiology",
+   "sample_size": 80,
+   "impact": 3,
+   "reason": "Repeat-procedure series giving operators concrete durability figures for focal pulsed field ablation lesions (PVI 85% versus mitral isthmus 33%-40%), though limited to 80 selected patients with recurrence."
+  },
+  "43137520": {
+   "pmid": "43137520",
+   "cardiology_relevant": true,
+   "design": "observational",
+   "subspecialty": "electrophysiology",
+   "sample_size": 523,
+   "impact": 3,
+   "reason": "Largest genotyped ring-like scar cohort finds genotype adds no prognostic value beyond ECG, imaging and arrhythmic phenotype, supporting phenotype-driven ICD decisions in this uncommon entity."
+  },
+  "43130538": {
+   "pmid": "43130538",
+   "cardiology_relevant": true,
+   "design": "other",
+   "subspecialty": "thrombosis_vascular",
+   "sample_size": 130,
+   "impact": 2,
+   "reason": "Single-arm device feasibility study whose efficacy endpoint is the RV/LV ratio; the 97% reduction in procedural blood loss is notable but there is no comparator arm or clinical outcome."
+  },
+  "43130462": {
+   "pmid": "43130462",
+   "cardiology_relevant": true,
+   "design": "observational",
+   "subspecialty": "imaging",
+   "sample_size": 495,
+   "impact": 2,
+   "reason": "Multicentre cohort showing reduced echocardiographic cardiac power output independently predicts mortality in ATTR-CM; an incremental prognostic marker with a post hoc derived cut-off."
+  },
+  "43128289": {
+   "pmid": "43128289",
+   "cardiology_relevant": true,
+   "design": "observational",
+   "subspecialty": "structural_valve",
+   "sample_size": 915,
+   "impact": 3,
+   "reason": "Five-year registry data showing residual MR of exactly 2+ after transcatheter edge-to-edge repair carries worse outcomes than 1+, with effect modification by MR cause; a relevant refinement of procedural success criteria."
+  },
+  "43120985": {
+   "pmid": "43120985",
+   "cardiology_relevant": true,
+   "design": "observational",
+   "subspecialty": "interventional",
+   "sample_size": 160,
+   "impact": 3,
+   "reason": "Prospective multicentre physiology study answering a practical question cleanly: treating the index lesion shifts bystander FFR by only -0.01, so repeat measurement is unnecessary."
+  },
+  "43114852": {
+   "pmid": "43114852",
+   "cardiology_relevant": true,
+   "design": "observational",
+   "subspecialty": "imaging",
+   "sample_size": 208,
+   "impact": 2,
+   "reason": "Single-institution retrospective deep learning model for septal flash detection with good AUC but no external or prospective validation."
+  },
+  "43113543": {
+   "pmid": "43113543",
+   "cardiology_relevant": true,
+   "design": "observational",
+   "subspecialty": "electrophysiology",
+   "sample_size": 208,
+   "impact": 2,
+   "reason": "Retrospective genotype-phenotype analysis of 208 DSG2 arrhythmogenic cardiomyopathy carriers identifying higher-risk variant regions; niche and requiring confirmation before it guides risk stratification."
+  },
+  "43134069": {
+   "pmid": "43134069",
+   "cardiology_relevant": true,
+   "design": "observational",
+   "subspecialty": "imaging",
+   "sample_size": 399,
+   "impact": 2,
+   "reason": "Retrospective CMR feature-tracking study where strain and mechanical dispersion improved in-sample discrimination for arrhythmic events, which the authors note needs prospective validation before informing ICD choice."
+  },
+  "43134060": {
+   "pmid": "43134060",
+   "cardiology_relevant": true,
+   "design": "observational",
+   "subspecialty": "electrophysiology",
+   "sample_size": 57,
+   "impact": 2,
+   "reason": "Fifty-seven-patient multicentre experience showing extravascular ICD implantation is feasible in hypertrophic cardiomyopathy, with short follow-up and no comparator."
+  },
+  "43132289": {
+   "pmid": "43132289",
+   "cardiology_relevant": true,
+   "design": "other",
+   "subspecialty": "congenital",
+   "sample_size": null,
+   "impact": 2,
+   "reason": "ISHLT special interest group roadmap for adult congenital heart disease heart failure care, focused on workforce, registries and infrastructure rather than clinical data."
   }
  },
  "summaries": {},
