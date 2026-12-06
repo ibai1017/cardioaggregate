@@ -519,11 +519,48 @@
    ],
    "editorial_take": null,
    "practice_implications": "This is the clearest quantitative backing yet for treating risk factors as part of rhythm management rather than as general health advice: in patients going to ablation, adding structured risk-factor management is associated with a third fewer recurrences, with unusually consistent results across trials, so it belongs in the pre- and post-ablation pathway. For primary prevention the message is more specific than 'lifestyle matters' \u2014 the benefit traced largely to treating heart failure and hypertension, which argues for optimising those drugs in patients at risk of AF. Do not extend this to stroke prevention: there was no effect on stroke or TIA, so anticoagulation decisions remain governed by CHA2DS2-VASc, not by how well risk factors are controlled."
+  },
+  "43130528": {
+   "bottom_line": "In a 48-institution US echocardiography registry, 27,815 of 35,343 patients with moderate aortic stenosis (78.7%) carried at least one PROGRESS-trial at-risk feature, and their 2-year mortality (20.1%, 95% CI 19.5%-20.7%) and heart failure hospitalisation (44.6%, 95% CI 43.8%-45.3%) approached that of severe AS (23.5% and 54.8%) and roughly doubled the rates seen in moderate AS without such features (9.0% and 21.9%, P < 0.0001 for both) \u2014 despite identical rates of progression to severe AS.",
+   "design": "Retrospective observational cohort study using deidentified data from the egnite Registry, drawn from 14,859,523 patients at 48 US institutions (IRB exempt). Mortality was estimated by Kaplan-Meier; aortic valve replacement, heart failure hospitalisation and progression to severe AS were estimated by the Aalen-Johansen method with death treated as a competing event. No randomisation, blinding or adjudication; no multivariable adjustment is reported in the abstract.",
+   "population": "53,994 patients with at least moderate aortic stenosis by echocardiography per ACC/AHA criteria, identified on or after 1 January 2022: 35,343 (65.5%) moderate AS and 18,651 (34.5%) severe AS. Age, sex, comorbidity profile and the proportion undergoing aortic valve replacement during follow-up are not reported in the abstract.",
+   "intervention": "Exposure was the presence of at least one at-risk feature as defined by the PROGRESS trial criteria: valve-related symptoms, left ventricular ejection fraction <60%, diastolic dysfunction grade 2 or more, stroke volume index <35 mL/m2, atrial fibrillation, or elevated natriuretic peptide levels. 27,815 of 35,343 patients with moderate AS (78.7%) met at least one.",
+   "comparison": "Patients with moderate AS and no at-risk feature, with severe AS patients shown as an additional reference group.",
+   "outcomes": "Two-year cumulative mortality: moderate AS without at-risk features 9.0% (95% CI 8.1%-9.9%), moderate AS with at-risk features 20.1% (95% CI 19.5%-20.7%), severe AS 23.5% (95% CI 22.7%-24.3%); P < 0.0001. Two-year hospitalisation with heart failure: 21.9% (95% CI 20.7%-23.2%), 44.6% (95% CI 43.8%-45.3%) and 54.8% (95% CI 53.9%-55.8%) respectively; P < 0.0001. Progression to severe AS at 2 years, with follow-up censored at aortic valve replacement: 28.2% with at-risk features versus 26.3% without (no CI or P value reported). Aortic valve replacement was a prespecified outcome but no rates are reported in the abstract.",
+   "key_results": [
+    "78.7% of moderate AS patients (27,815 of 35,343) had at least one at-risk feature, so the 'low-risk moderate AS' patient that guideline surveillance intervals implicitly assume is the exception, not the rule.",
+    "Two-year mortality with at-risk features was 20.1% (95% CI 19.5%-20.7%), much closer to severe AS (23.5%, 95% CI 22.7%-24.3%) than to moderate AS without those features (9.0%, 95% CI 8.1%-9.9%); P < 0.0001.",
+    "Two-year heart failure hospitalisation showed the same pattern: 44.6% (95% CI 43.8%-45.3%) with at-risk features versus 21.9% (95% CI 20.7%-23.2%) without, and 54.8% (95% CI 53.9%-55.8%) in severe AS; P < 0.0001.",
+    "Progression to severe AS was essentially identical with and without at-risk features (28.2% vs 26.3%), meaning the excess death and heart failure is not explained by faster valve deterioration.",
+    "The denominators are large: 53,994 patients with at least moderate AS screened from 14,859,523 patients across 48 institutions."
+   ],
+   "strengths": [
+    "Very large, multi-institutional, contemporary (2022 onward) real-world sample, which is exactly the setting in which moderate AS surveillance decisions are made.",
+    "Uses the prespecified PROGRESS trial at-risk definition rather than a newly derived one, so the results directly describe the population those ongoing randomised trials are enrolling and will help interpret them.",
+    "Appropriate competing-risk methodology (Aalen-Johansen with death as competing event) for the non-fatal endpoints, rather than naive Kaplan-Meier.",
+    "Severe AS included as a natural comparator, which makes the magnitude of risk immediately interpretable to a clinician.",
+    "The progression analysis is the most informative part: by showing identical rates of progression to severe AS, it separates valve-related haemodynamic deterioration from the comorbidity burden that the at-risk features actually capture.",
+    "Confidence intervals are narrow throughout because of the sample size."
+   ],
+   "limitations": [
+    "Purely observational and, as reported in the abstract, unadjusted: the at-risk features include atrial fibrillation, reduced ejection fraction, diastolic dysfunction and elevated natriuretic peptides, all of which predict death and heart failure independently of any valve disease, so the comparison is substantially confounded by comorbidity rather than isolating a valve effect.",
+    "The near-identical progression to severe AS strongly suggests the excess risk is driven by those comorbidities, not by the stenosis \u2014 which undercuts the implication that intervening on the valve would reduce it. This cohort cannot answer whether earlier aortic valve replacement helps; only the randomised trials can.",
+    "Registry data derived from echocardiographic reports and administrative coding: AS grading was not centrally adjudicated, and misclassification of moderate versus severe AS is likely, particularly in low-flow states (a stroke volume index <35 mL/m2 is itself one of the at-risk features).",
+    "Outcome ascertainment within a registry may be incomplete for deaths and hospitalisations occurring outside the contributing institutions, which would bias absolute event rates downward.",
+    "Only 2-year follow-up; AS management decisions turn on longer horizons.",
+    "Aortic valve replacement was prespecified as an outcome but is not reported, and censoring at valve replacement for the progression analysis makes the progression estimates vulnerable to informative censoring if patients with at-risk features underwent replacement earlier.",
+    "Forty-eight US institutions using a single commercial registry platform: generalisability outside that network and outside the US is unknown.",
+    "The egnite Registry is a commercial database and no funding or conflict-of-interest statement is reported in the abstract \u2014 worth noting given the commercial interest in expanding TAVR to moderate AS.",
+    "Baseline characteristics, medical therapy and the relative contribution of individual at-risk features are not reported."
+   ],
+   "editorial_take": null,
+   "practice_implications": "Practically, a patient with moderate AS plus any of symptoms, ejection fraction <60%, grade 2 or worse diastolic dysfunction, low stroke volume index, atrial fibrillation or raised natriuretic peptides should not be filed under routine 1-to-2-year surveillance: their 2-year mortality and heart failure risk are roughly double, and nearly four in five such patients fall into this group. The actionable step today is tighter follow-up and aggressive treatment of the comorbidities those features represent \u2014 heart failure therapy, rhythm management, blood pressure \u2014 not earlier valve intervention, since progression to severe AS was no faster and this dataset cannot show that replacing the valve changes the outcome. Treat it as the epidemiological groundwork for PROGRESS and similar trials and wait for their randomised results before extending TAVR to moderate AS."
   }
  },
  "basis": {
   "43126528": "abstract",
-  "43134158": "abstract"
+  "43134158": "abstract",
+  "43130528": "abstract"
  },
  "candidates": [
   {
