@@ -55,7 +55,188 @@
   "43148897"
  ],
  "selected": [],
- "triage": {},
+ "triage": {
+  "43170720": {
+   "pmid": "43170720",
+   "cardiology_relevant": true,
+   "design": "rct",
+   "subspecialty": "thrombosis_vascular",
+   "sample_size": 262,
+   "impact": 3,
+   "reason": "Positive but modest open-label trial of intra-arterial cooling during thrombectomy whose authors call for independent confirmation, and a companion trial of the same intervention was neutral."
+  },
+  "43170719": {
+   "pmid": "43170719",
+   "cardiology_relevant": true,
+   "design": "rct",
+   "subspecialty": "thrombosis_vascular",
+   "sample_size": 258,
+   "impact": 3,
+   "reason": "Neutral randomized trial of selective intra-arterial cooling during thrombectomy, informative mainly as a counterweight to the concurrent positive trial."
+  },
+  "43168240": {
+   "pmid": "43168240",
+   "cardiology_relevant": true,
+   "design": "other",
+   "subspecialty": "electrophysiology",
+   "sample_size": null,
+   "impact": 2,
+   "reason": "Narrative review reappraising the roles of left atrial appendage closure versus anticoagulation without new data."
+  },
+  "43159101": {
+   "pmid": "43159101",
+   "cardiology_relevant": true,
+   "design": "rct_secondary",
+   "subspecialty": "prevention_lipids",
+   "sample_size": 6595,
+   "impact": 4,
+   "reason": "Thirty-year follow-up of WOSCOPS, the longest post-statin trial follow-up to date, showing a durable legacy reduction in cardiovascular morbidity and mortality after only five years of therapy."
+  },
+  "43152214": {
+   "pmid": "43152214",
+   "cardiology_relevant": true,
+   "design": "other",
+   "subspecialty": "prevention_lipids",
+   "sample_size": 2600,
+   "impact": 2,
+   "reason": "Translational biomarker and mouse work identifying ACBP as a lipid-independent driver of residual atherosclerotic risk, with no clinical application yet."
+  },
+  "43150805": {
+   "pmid": "43150805",
+   "cardiology_relevant": true,
+   "design": "rct_secondary",
+   "subspecialty": "prevention_lipids",
+   "sample_size": 11971,
+   "impact": 3,
+   "reason": "Exploratory ASPREE analysis showing hs-CRP, hs-troponin I and NT-proBNP add only modest incremental prediction beyond conventional risk factors in healthy older adults."
+  },
+  "43142683": {
+   "pmid": "43142683",
+   "cardiology_relevant": true,
+   "design": "meta_analysis",
+   "subspecialty": "electrophysiology",
+   "sample_size": 78880,
+   "impact": 3,
+   "reason": "Large meta-analysis linking longer diagnosis-to-ablation time with worse outcomes, but pooled from observational studies with confounding by AF burden and no optimal threshold defined."
+  },
+  "43170779": {
+   "pmid": "43170779",
+   "cardiology_relevant": true,
+   "design": "rct",
+   "subspecialty": "heart_failure",
+   "sample_size": 1136,
+   "impact": 3,
+   "reason": "Pragmatic cluster-assigned implementation trial showing an EHR alert nearly doubles new MRA prescribing across three health systems, but the endpoint is prescribing rather than clinical outcomes."
+  },
+  "43159099": {
+   "pmid": "43159099",
+   "cardiology_relevant": true,
+   "design": "rct_secondary",
+   "subspecialty": "electrophysiology",
+   "sample_size": 1340,
+   "impact": 3,
+   "reason": "Post hoc LOOP analysis associating a higher AF polygenic risk score with greater AF burden, explicitly exploratory with no immediate clinical action."
+  },
+  "43152265": {
+   "pmid": "43152265",
+   "cardiology_relevant": true,
+   "design": "other",
+   "subspecialty": "interventional",
+   "sample_size": null,
+   "impact": 3,
+   "reason": "First dedicated European Bifurcation Club consensus guidance on ostial left circumflex PCI, useful for operators but resting on observational evidence."
+  },
+  "43147578": {
+   "pmid": "43147578",
+   "cardiology_relevant": true,
+   "design": "observational",
+   "subspecialty": "heart_failure",
+   "sample_size": 107419,
+   "impact": 3,
+   "reason": "Large active-comparator cohort showing SGLT2 inhibitor benefits are relatively constant but absolutely greater at higher predicted heart failure risk, largely confirming expected risk-based targeting."
+  },
+  "43146448": {
+   "pmid": "43146448",
+   "cardiology_relevant": true,
+   "design": "observational",
+   "subspecialty": "hypertension",
+   "sample_size": 366443,
+   "impact": 2,
+   "reason": "Hypothesis-generating UK Biobank and Mendelian randomization analysis of blood pressure, bone mineral density and antihypertensive drug targets with no direct clinical consequence."
+  },
+  "43158263": {
+   "pmid": "43158263",
+   "cardiology_relevant": true,
+   "design": "observational",
+   "subspecialty": "imaging",
+   "sample_size": 24820,
+   "impact": 3,
+   "reason": "Large multicenter registry deriving age- and sex-adjusted PET myocardial flow reserve percentiles that outperform fixed thresholds, but this is risk-stratification refinement rather than a practice-changing result."
+  },
+  "43152202": {
+   "pmid": "43152202",
+   "cardiology_relevant": true,
+   "design": "rct_secondary",
+   "subspecialty": "thrombosis_vascular",
+   "sample_size": 196,
+   "impact": 3,
+   "reason": "Prespecified quality-of-life analysis of C-TRACT showing iliac vein stenting improves patient-reported outcomes in post-thrombotic syndrome, limited by open-label design and modest size."
+  },
+  "43152264": {
+   "pmid": "43152264",
+   "cardiology_relevant": true,
+   "design": "meta_analysis",
+   "subspecialty": "interventional",
+   "sample_size": 3058,
+   "impact": 2,
+   "reason": "Network meta-analysis finding no difference between crystalline and amorphous paclitaxel-coated balloons, a narrow formulation question with only 364 patients in the amorphous arm."
+  },
+  "43168255": {
+   "pmid": "43168255",
+   "cardiology_relevant": true,
+   "design": "observational",
+   "subspecialty": "electrophysiology",
+   "sample_size": 877,
+   "impact": 3,
+   "reason": "Prospective multicentre validation of the AFTER tool for 30-day mortality in emergency department atrial fibrillation with excellent discrimination, but prediction-tool work rather than an outcome trial."
+  },
+  "43168233": {
+   "pmid": "43168233",
+   "cardiology_relevant": true,
+   "design": "observational",
+   "subspecialty": "general",
+   "sample_size": 1042,
+   "impact": 3,
+   "reason": "Useful natural-history data showing SCAD recurrence peaks in the first year yet persists for decades, though the proposed risk score is hypothesis-generating with weak discrimination."
+  },
+  "43158653": {
+   "pmid": "43158653",
+   "cardiology_relevant": true,
+   "design": "observational",
+   "subspecialty": "electrophysiology",
+   "sample_size": 1128,
+   "impact": 3,
+   "reason": "Propensity-weighted target trial emulation favouring left bundle branch pacing over right ventricular pacing on hard endpoints, but non-randomized and susceptible to confounding by indication."
+  },
+  "43158068": {
+   "pmid": "43158068",
+   "cardiology_relevant": true,
+   "design": "other",
+   "subspecialty": "cardio_oncology",
+   "sample_size": null,
+   "impact": 2,
+   "reason": "ESC Cardiovascular Round Table report outlining cardio-oncology research and surveillance priorities, with no new data."
+  },
+  "43160328": {
+   "pmid": "43160328",
+   "cardiology_relevant": true,
+   "design": "observational",
+   "subspecialty": "imaging",
+   "sample_size": 36471,
+   "impact": 3,
+   "reason": "Externally validated deep-learning body composition score that estimates cardiorespiratory fitness from routine CT attenuation scans, a promising surrogate marker rather than an outcome-changing finding."
+  }
+ },
  "summaries": {},
  "basis": {},
  "candidates": [
