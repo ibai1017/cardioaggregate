@@ -54,7 +54,9 @@
   "43145978",
   "43148897"
  ],
- "selected": [],
+ "selected": [
+  "43159101"
+ ],
  "triage": {
   "43170720": {
    "pmid": "43170720",
@@ -415,6 +417,96 @@
    "sample_size": 104,
    "impact": 2,
    "reason": "Small retrospective study correlating MRI abdominal lymphatic abnormality scores with protein-losing enteropathy and ascites in adolescent Fontan patients, requiring external validation."
+  },
+  "43159139": {
+   "pmid": "43159139",
+   "cardiology_relevant": true,
+   "design": "observational",
+   "subspecialty": "congenital",
+   "sample_size": 724,
+   "impact": 2,
+   "reason": "Single-centre cross-sectional study associating liver stiffness with multisystem biomarker abnormalities in adult congenital heart disease, without established cut-offs or outcome data."
+  },
+  "43158648": {
+   "pmid": "43158648",
+   "cardiology_relevant": true,
+   "design": "other",
+   "subspecialty": "cardiac_surgery",
+   "sample_size": null,
+   "impact": 2,
+   "reason": "ISHLT consensus statement standardizing pathological processing of explanted hearts, valuable for transplant pathology and biobanking but not a clinical finding."
+  },
+  "43154214": {
+   "pmid": "43154214",
+   "cardiology_relevant": true,
+   "design": "observational",
+   "subspecialty": "cardiac_surgery",
+   "sample_size": 97,
+   "impact": 2,
+   "reason": "Small retrospective single-centre comparison suggesting moderate hypothermia with retrograde cerebral perfusion matches deep hypothermic arrest for pulmonary thromboendarterectomy, underpowered for stroke and mortality."
+  },
+  "43152266": {
+   "pmid": "43152266",
+   "cardiology_relevant": true,
+   "design": "observational",
+   "subspecialty": "interventional",
+   "sample_size": 31,
+   "impact": 2,
+   "reason": "First clinical pilot of a combined OCT-near-infrared autofluorescence catheter showing feasibility and higher signal in ACS culprit lesions, far from clinical utility."
+  },
+  "43150812": {
+   "pmid": "43150812",
+   "cardiology_relevant": true,
+   "design": "other",
+   "subspecialty": "electrophysiology",
+   "sample_size": null,
+   "impact": 2,
+   "reason": "State-of-the-art review of AI-based ECG analysis across arrhythmia care and general cardiology, with no new data."
+  },
+  "43148898": {
+   "pmid": "43148898",
+   "cardiology_relevant": true,
+   "design": "observational",
+   "subspecialty": "heart_failure",
+   "sample_size": 1699,
+   "impact": 4,
+   "reason": "Essentially the whole US experience of DCD heart transplantation by direct procurement, showing functional warm ischaemic time beyond 30 minutes carried no survival or early morbidity penalty, which challenges a widely applied donor acceptance threshold and could expand the donor pool."
+  },
+  "43147882": {
+   "pmid": "43147882",
+   "cardiology_relevant": true,
+   "design": "observational",
+   "subspecialty": "imaging",
+   "sample_size": 6124,
+   "impact": 3,
+   "reason": "Consecutive real-world deployment of an AI hypertrophic cardiomyopathy detector showing most AI-positive patients had other explanations and only one new diagnosis among 319, a useful caution for AI echo screening."
+  },
+  "43146443": {
+   "pmid": "43146443",
+   "cardiology_relevant": true,
+   "design": "observational",
+   "subspecialty": "hypertension",
+   "sample_size": null,
+   "impact": 2,
+   "reason": "Prospective cohort linking frequent personal care product use to modestly higher incident hypertension, based on self-reported exposure with a hazard ratio of only 1.08."
+  },
+  "43145978": {
+   "pmid": "43145978",
+   "cardiology_relevant": true,
+   "design": "observational",
+   "subspecialty": "electrophysiology",
+   "sample_size": 2703,
+   "impact": 3,
+   "reason": "International multicentre study with external validation showing sex differences in the diagnostic value of syncope features are small, while women had less cardiac syncope and fewer events."
+  },
+  "43148897": {
+   "pmid": "43148897",
+   "cardiology_relevant": true,
+   "design": "observational",
+   "subspecialty": "heart_failure",
+   "sample_size": 1242,
+   "impact": 2,
+   "reason": "Large registry analysis associating remote monitoring adherence with better survival and INR control after HeartMate 3 implantation, but the survival signal is confounded by healthy-adherer bias."
   }
  },
  "summaries": {},
