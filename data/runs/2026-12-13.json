@@ -509,8 +509,45 @@
    "reason": "Large registry analysis associating remote monitoring adherence with better survival and INR control after HeartMate 3 implantation, but the survival signal is confounded by healthy-adherer bias."
   }
  },
- "summaries": {},
- "basis": {},
+ "summaries": {
+  "43159101": {
+   "bottom_line": "In the longest post-statin trial follow-up reported to date, a mean of 4.9 years of pravastatin in high-LDL-C men without prior myocardial infarction was still associated with lower cardiovascular morbidity and cardiovascular mortality up to 30 years after randomization, although all-cause mortality was not significantly reduced.",
+   "design": "Long-term observational extension of a double-blind, placebo-controlled randomized primary prevention trial (West of Scotland Coronary Prevention Study), with remote follow-up to up to 29.8 years via linkage to routine electronic health records; analysed by original randomized allocation.",
+   "population": "6595 men aged 45 to 64 years with LDL-C 155 mg/dL (4.0 mmol/L) or higher on 2 separate occasions and no history of myocardial infarction, randomized at 120 primary care screening clinics in Scotland between February 1, 1989 and September 30, 1991. Mean age at randomization 55 years (SD, 5.5), mean body mass index 26 (SD, 3.2), mean LDL-C 192 mg/dL (SD, 17) (4.9 mmol/L [SD, 0.45]). Record linkage was achieved for 6567 participants (99.6%).",
+   "intervention": "Pravastatin 40 mg once daily for a mean of 4.9 years during the original trial, with no trial-assigned treatment thereafter.",
+   "comparison": "Identical matching placebo for a mean of 4.9 years. Within 20 years, 77% of surviving participants in each group were taking statin treatment.",
+   "outcomes": "Cardiovascular mortality and cumulative cardiovascular morbidity up to 30 years after randomization (median follow-up 25.9 years). Cardiovascular mortality was lower by 16% with pravastatin (579 [17.6%] vs 671 [20.5%]; rate ratio, 0.84 [95% CI, 0.75-0.94]; P value not reported). Recurrent myocardial infarction hospitalization event rates were lower by 20% (421 events, rate 5.74 per 1000 patient-years, vs 520 events, rate 7.26 per 1000 patient-years; rate ratio, 0.80 [95% CI, 0.70-0.93]; P value not reported). All-cause mortality was not lower (1818 [55.2%] vs 1864 [56.9%]; hazard ratio, 0.95 [95% CI, 0.89-1.01]; P value not reported), but restricted mean survival time was higher (23.0 vs 22.6 years; difference, 0.41 years [95% CI, 0.01-0.80]; P value not reported).",
+   "key_results": [
+    "Cardiovascular mortality: 579 (17.6%) with pravastatin vs 671 (20.5%) with placebo; rate ratio, 0.84 (95% CI, 0.75-0.94), a 16% lower rate.",
+    "Recurrent myocardial infarction hospitalizations: 421 events (5.74 per 1000 patient-years) vs 520 events (7.26 per 1000 patient-years); rate ratio, 0.80 (95% CI, 0.70-0.93), a 20% lower rate.",
+    "All-cause mortality: 1818 (55.2%) vs 1864 (56.9%); hazard ratio, 0.95 (95% CI, 0.89-1.01), not significantly lower.",
+    "Restricted mean survival time: 23.0 vs 22.6 years; difference, 0.41 years (95% CI, 0.01-0.80).",
+    "Statin use equalized after the trial: within 20 years, 77% of surviving participants in each group were taking a statin, yet the between-group difference in cardiovascular outcomes persisted.",
+    "No evidence of higher risk of noncardiovascular hospitalization or death with pravastatin, as stated by the authors; specific noncardiovascular event numbers not reported in the abstract."
+   ],
+   "strengths": [
+    "Randomized, double-blind, placebo-controlled allocation in the original trial, so the comparison groups should be balanced at baseline.",
+    "Exceptionally long follow-up of up to 29.8 years (median 25.9 years), the longest reported after a statin trial.",
+    "Near-complete outcome ascertainment, with record linkage achieved in 6567 of 6595 participants (99.6%), limiting attrition bias.",
+    "Concordant direction of effect across cardiovascular morbidity and cardiovascular mortality, and a gain in restricted mean survival time.",
+    "Because post-trial statin use converged to 77% in both groups, the persisting difference cannot be explained by continued differential treatment and supports a genuine legacy effect of earlier LDL-C lowering."
+   ],
+   "limitations": [
+    "Post-trial follow-up was observational and based on routine electronic health record linkage rather than adjudicated trial endpoints, so outcome misclassification is possible.",
+    "Only men aged 45 to 64 years with markedly elevated LDL-C (mean 192 mg/dL) were enrolled, so the findings do not speak to women, older adults, or people with lower baseline LDL-C.",
+    "All-cause mortality was not significantly reduced (hazard ratio, 0.95 [95% CI, 0.89-1.01]) and the restricted mean survival time gain was small (0.41 years) with a confidence interval close to zero (0.01-0.80).",
+    "Multiple cardiovascular outcomes were examined over 30 years and the abstract reports no P values or adjustment for multiplicity, so individual estimates should be read as supportive rather than confirmatory.",
+    "Pravastatin 40 mg is a low-intensity regimen by current standards, so the magnitude of legacy benefit from contemporary high-intensity statin therapy cannot be inferred directly.",
+    "Post-trial statin use was not randomized, and crossover to statins in both groups would be expected to dilute rather than create the observed difference; residual confounding from differing post-trial care cannot be excluded.",
+    "Funding and conflict of interest disclosures are not reported in the material provided."
+   ],
+   "editorial_take": null,
+   "practice_implications": "These data argue that a period of LDL-C lowering in midlife in high-risk men confers cardiovascular benefit that persists for decades after the drug is stopped or after both groups are treated, strengthening the case for starting and sustaining statin therapy for primary prevention rather than deferring it. The reassuring long-term safety signal, with no excess noncardiovascular hospitalization or death, is useful when counselling patients who are reluctant to begin lifelong therapy. Because all-cause mortality was not significantly reduced and the absolute survival gain was modest, the discussion with patients is best framed around avoiding cardiovascular events rather than promising longer life."
+  }
+ },
+ "basis": {
+  "43159101": "abstract"
+ },
  "candidates": [
   {
    "pmid": "43177758",
