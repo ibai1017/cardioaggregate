@@ -359,10 +359,19 @@
    "journal": "Europace",
    "title": "Effects of lifestyle and risk factor management on new-onset or recurrent atrial fibrillation - A Meta-analysis by the EHRA Scientific Initiatives Committee.",
    "url": "https://doi.org/10.1093/europace/euag346"
+  },
+  "43159101": {
+   "digest": "2026-12-13",
+   "journal": "JAMA",
+   "title": "Long-Term Legacy of Statins for Primary Cardiovascular Disease Prevention in Men: The West of Scotland Coronary Prevention Study.",
+   "url": "https://doi.org/10.1001/jama.2026.22665"
   }
  },
  "editorials": {},
  "guidelines": {
+  "2026accahaaafpaanpaccpacogamaaspcpcnaguidelineontheprimarypreventionofcardiovasculardiseaseareportoftheamericancollegeofcardiologyamericanheartassociationjointcommitteeonclinicalpracticeguidelines": "2026-12-13",
+  "2026accprimarypreventionguidelineataglance": "2026-12-13",
+  "immunemediatedmyocardialinflammationmultimodalityimagingandaphenotypebasedframeworkfordiagnosisandmanagementascientificstatementfromtheamericanheartassociation": "2026-12-13",
   "virtualremoteandhybridcardiacrehabilitationascientificstatementfromtheamericanheartassociation": "2026-12-05"
  }
 }
