@@ -235,6 +235,186 @@
    "sample_size": 36471,
    "impact": 3,
    "reason": "Externally validated deep-learning body composition score that estimates cardiorespiratory fitness from routine CT attenuation scans, a promising surrogate marker rather than an outcome-changing finding."
+  },
+  "43160282": {
+   "pmid": "43160282",
+   "cardiology_relevant": true,
+   "design": "rct_secondary",
+   "subspecialty": "electrophysiology",
+   "sample_size": 197,
+   "impact": 3,
+   "reason": "Prespecified 1-year follow-up of DARE-AF showing dapagliflozin does not reduce AF recurrence after ablation, a clean null signal but underpowered with only 47 events and a 3-month treatment course."
+  },
+  "43158659": {
+   "pmid": "43158659",
+   "cardiology_relevant": true,
+   "design": "observational",
+   "subspecialty": "electrophysiology",
+   "sample_size": 10033,
+   "impact": 3,
+   "reason": "Large two-site series defining the 0.69% incidence and distinct temporal patterns of pericardial effusion after ablation versus device implantation, useful complication benchmarking."
+  },
+  "43150815": {
+   "pmid": "43150815",
+   "cardiology_relevant": true,
+   "design": "observational",
+   "subspecialty": "electrophysiology",
+   "sample_size": 20490,
+   "impact": 3,
+   "reason": "Externally validated all-cause death risk score for atrial fibrillation that outperforms CHA2DS2-VASc, but prediction-model work with moderate discrimination."
+  },
+  "43177758": {
+   "pmid": "43177758",
+   "cardiology_relevant": true,
+   "design": "observational",
+   "subspecialty": "heart_failure",
+   "sample_size": 2207,
+   "impact": 2,
+   "reason": "Single-centre retrospective study showing CA 125 and CEA track haemodynamic stress but add no prognostic information beyond NT-proBNP in reduced ejection fraction."
+  },
+  "43172606": {
+   "pmid": "43172606",
+   "cardiology_relevant": true,
+   "design": "observational",
+   "subspecialty": "structural_valve",
+   "sample_size": 2110,
+   "impact": 3,
+   "reason": "Prospective multicentre follow-up confirming 1-year safety of a prespecified algorithm for conduction disturbances after TAVR, though non-comparative and extending a previously reported 30-day result."
+  },
+  "43170749": {
+   "pmid": "43170749",
+   "cardiology_relevant": true,
+   "design": "observational",
+   "subspecialty": "imaging",
+   "sample_size": 1014,
+   "impact": 3,
+   "reason": "International multicentre derivation of sex-specific aortic valve calcium thresholds for bicuspid aortic stenosis, showing men need a far higher threshold than guidelines suggest, but diagnostic threshold work without outcome validation."
+  },
+  "43159551": {
+   "pmid": "43159551",
+   "cardiology_relevant": true,
+   "design": "observational",
+   "subspecialty": "congenital",
+   "sample_size": 1200,
+   "impact": 3,
+   "reason": "Largest registry of endocarditis after transcatheter pulmonary valve implantation, reporting a four-fold higher adjusted risk with MELODY than SAPIEN valves, though vulnerable to confounding by implant era and valve size."
+  },
+  "43158392": {
+   "pmid": "43158392",
+   "cardiology_relevant": true,
+   "design": "observational",
+   "subspecialty": "imaging",
+   "sample_size": 9394,
+   "impact": 3,
+   "reason": "Large multicentre study showing resting lung ultrasound B-lines stratify mortality risk beyond ejection fraction in chronic coronary syndromes, across the full ejection fraction range."
+  },
+  "43150820": {
+   "pmid": "43150820",
+   "cardiology_relevant": true,
+   "design": "observational",
+   "subspecialty": "prevention_lipids",
+   "sample_size": 4736,
+   "impact": 3,
+   "reason": "Fourteen-year SAFEHEART follow-up confirming lipoprotein(a) is independently associated with cardiovascular events in familial hypercholesterolaemia, supporting joint Lp(a) and LDL-C assessment."
+  },
+  "43147879": {
+   "pmid": "43147879",
+   "cardiology_relevant": true,
+   "design": "observational",
+   "subspecialty": "imaging",
+   "sample_size": 2077,
+   "impact": 3,
+   "reason": "Population-based echocardiographic analysis showing HFA-PEFF major and minor criteria are not matched by their NT-proBNP associations, reproducibility or measurability, questioning the score's weighting."
+  },
+  "43145946": {
+   "pmid": "43145946",
+   "cardiology_relevant": true,
+   "design": "rct_secondary",
+   "subspecialty": "hypertension",
+   "sample_size": 1901,
+   "impact": 2,
+   "reason": "Post hoc STEP landmark analysis linking higher baseline pulse wave velocity to residual risk after intensive blood pressure control, based on only 90 events with borderline confidence intervals."
+  },
+  "43142327": {
+   "pmid": "43142327",
+   "cardiology_relevant": true,
+   "design": "observational",
+   "subspecialty": "prevention_lipids",
+   "sample_size": 6772,
+   "impact": 3,
+   "reason": "MESA modelling analysis suggesting the high-risk coronary calcium threshold in diabetes sits far below the usual 300 AU, conceptually useful but with very wide confidence intervals around the derived threshold."
+  },
+  "43158661": {
+   "pmid": "43158661",
+   "cardiology_relevant": true,
+   "design": "observational",
+   "subspecialty": "electrophysiology",
+   "sample_size": 4924,
+   "impact": 3,
+   "reason": "Nationwide French cohort quantifying premature battery depletion across subcutaneous ICD generators, with markedly better performance of contemporary non-advisory devices and no associated sudden deaths."
+  },
+  "43158657": {
+   "pmid": "43158657",
+   "cardiology_relevant": true,
+   "design": "observational",
+   "subspecialty": "electrophysiology",
+   "sample_size": 591,
+   "impact": 3,
+   "reason": "Single-centre registry showing a 33.6% five-year recurrence risk after severe ventricular arrhythmia in acute myocarditis, relevant to the new ESC wearable defibrillator guidance but explicitly hypothesis-generating in only 44 patients."
+  },
+  "43146445": {
+   "pmid": "43146445",
+   "cardiology_relevant": true,
+   "design": "other",
+   "subspecialty": "hypertension",
+   "sample_size": null,
+   "impact": 2,
+   "reason": "Mechanistic human cohort and rat work implicating gut fungal-bacterial interactions in blood pressure regulation, with no clinical application yet."
+  },
+  "43172608": {
+   "pmid": "43172608",
+   "cardiology_relevant": true,
+   "design": "observational",
+   "subspecialty": "electrophysiology",
+   "sample_size": 428,
+   "impact": 2,
+   "reason": "Nationwide autopsy-based epidemiology showing myocarditis-associated sudden cardiac death in young Australians is rare and declining, descriptive rather than practice-changing."
+  },
+  "43166848": {
+   "pmid": "43166848",
+   "cardiology_relevant": true,
+   "design": "other",
+   "subspecialty": "electrophysiology",
+   "sample_size": 101,
+   "impact": 1,
+   "reason": "Preclinical pig study identifying a three-microRNA signature predicting ischaemia-induced ventricular arrhythmia, far from clinical application."
+  },
+  "43164795": {
+   "pmid": "43164795",
+   "cardiology_relevant": true,
+   "design": "observational",
+   "subspecialty": "thrombosis_vascular",
+   "sample_size": 1489,
+   "impact": 3,
+   "reason": "Korean registry showing comparable 3-year revascularization outcomes for drug-eluting stents and drug-coated balloons in femoropopliteal disease overall, with a significant interaction favouring each by lesion length."
+  },
+  "43164088": {
+   "pmid": "43164088",
+   "cardiology_relevant": true,
+   "design": "observational",
+   "subspecialty": "hypertension",
+   "sample_size": 1555720,
+   "impact": 3,
+   "reason": "Very large and carefully designed pharmacoepidemiologic study finding no dementia advantage for blood-brain-barrier-crossing dihydropyridines, removing a proposed basis for drug selection."
+  },
+  "43164083": {
+   "pmid": "43164083",
+   "cardiology_relevant": true,
+   "design": "observational",
+   "subspecialty": "congenital",
+   "sample_size": 104,
+   "impact": 2,
+   "reason": "Small retrospective study correlating MRI abdominal lymphatic abnormality scores with protein-losing enteropathy and ascites in adolescent Fontan patients, requiring external validation."
   }
  },
  "summaries": {},
