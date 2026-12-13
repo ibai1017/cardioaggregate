@@ -5142,5 +5142,14 @@
    "Circulation"
   ]
  },
- "guideline_notes": {}
+ "guideline_notes": {
+  "43170459": {
+   "pmid": "43170459",
+   "summary": "This guideline retires and replaces the 2019 ACC/AHA primary prevention guideline, and is written for clinicians managing a wide range of populations from children to adults of all ages. Its stated purpose is to achieve optimal cardiovascular health and prevent atherosclerotic cardiovascular disease across the life course. It was built from a literature search conducted between April and October 2025 covering evidence published since August 2018, and is framed as a living, working document for cardiologists and other clinicians rather than a fixed statement."
+  },
+  "43146459": {
+   "pmid": "43146459",
+   "summary": "This AHA scientific statement sets out a phenotype-based, multimodality imaging framework for immune-mediated myocardial inflammation, which the authors describe as a shared injury pathway across autoimmune, infectious, ischemic, hemodynamic and toxic causes and a major contributor to adverse remodeling, arrhythmias and heart failure. It argues that no single modality captures a disease that evolves across spatial, temporal and molecular domains, and that combining imaging techniques with circulating biomarkers of myocardial injury, wall stress and systemic inflammation improves diagnostic precision, risk stratification, disease staging and longitudinal monitoring. The statement notes that endomyocardial biopsy remains necessary in selected patients for definitive histopathologic diagnosis and classification."
+  }
+ }
 }
