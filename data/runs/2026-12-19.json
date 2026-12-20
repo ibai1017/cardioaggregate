@@ -233,6 +233,186 @@
    "sample_size": 1377,
    "impact": 3,
    "reason": "Prespecified non-randomized comparison within ENVISAGE-TAVI AF showing more bleeding when antiplatelet therapy is added to anticoagulation after TAVR; supports existing practice but is confounded by design."
+  },
+  "43186066": {
+   "pmid": "43186066",
+   "cardiology_relevant": true,
+   "design": "other",
+   "subspecialty": "heart_failure",
+   "sample_size": null,
+   "impact": 2,
+   "reason": "Methodological review arguing for outpatient diuretic intensification as a trial endpoint; no new data."
+  },
+  "43213316": {
+   "pmid": "43213316",
+   "cardiology_relevant": true,
+   "design": "observational",
+   "subspecialty": "electrophysiology",
+   "sample_size": 19679,
+   "impact": 2,
+   "reason": "Simple two-variable prognostic score in atrial fibrillation with only modest to moderate discrimination; incremental over CHA2DS2-VA."
+  },
+  "43213307": {
+   "pmid": "43213307",
+   "cardiology_relevant": true,
+   "design": "observational",
+   "subspecialty": "heart_failure",
+   "sample_size": 32892,
+   "impact": 3,
+   "reason": "Large single-centre cohort suggesting a sex-specific prognostic effect of hypertension in heart failure, but the signal was inconsistent across modelling approaches."
+  },
+  "43187139": {
+   "pmid": "43187139",
+   "cardiology_relevant": true,
+   "design": "observational",
+   "subspecialty": "structural_valve",
+   "sample_size": 13651,
+   "impact": 3,
+   "reason": "Nationwide TAVI registry quantifying loss of life expectancy versus the general population; useful for counselling but not practice changing."
+  },
+  "43187131": {
+   "pmid": "43187131",
+   "cardiology_relevant": true,
+   "design": "rct_secondary",
+   "subspecialty": "interventional",
+   "sample_size": 229,
+   "impact": 3,
+   "reason": "Prespecified subgroup of only 229 left main patients within OCCUPI; supportive of OCT guidance but underpowered and hypothesis-generating."
+  },
+  "43179560": {
+   "pmid": "43179560",
+   "cardiology_relevant": true,
+   "design": "observational",
+   "subspecialty": "hypertension",
+   "sample_size": 16829,
+   "impact": 3,
+   "reason": "Pooled cohort analysis of systolic blood pressure and outcomes in older adults addressing a live guideline disagreement, but observational and with mostly null interaction tests."
+  },
+  "43196278": {
+   "pmid": "43196278",
+   "cardiology_relevant": true,
+   "design": "rct_secondary",
+   "subspecialty": "interventional",
+   "sample_size": 994,
+   "impact": 3,
+   "reason": "Post hoc subgroup analysis of OPTION-STEMI using a data-derived GRACE threshold; interesting signal but exploratory."
+  },
+  "43186712": {
+   "pmid": "43186712",
+   "cardiology_relevant": true,
+   "design": "observational",
+   "subspecialty": "electrophysiology",
+   "sample_size": 5627,
+   "impact": 2,
+   "reason": "Registry post hoc analysis showing late new-onset atrial fibrillation after myocardial infarction carries worse one-year outcomes; prognostic and confirmatory."
+  },
+  "43177758": {
+   "pmid": "43177758",
+   "cardiology_relevant": true,
+   "design": "observational",
+   "subspecialty": "heart_failure",
+   "sample_size": 2207,
+   "impact": 2,
+   "reason": "Retrospective study showing tumour markers add no prognostic information beyond NT-proBNP in reduced ejection fraction."
+  },
+  "43213314": {
+   "pmid": "43213314",
+   "cardiology_relevant": true,
+   "design": "observational",
+   "subspecialty": "electrophysiology",
+   "sample_size": 146,
+   "impact": 2,
+   "reason": "Small single-centre study deriving a multimodal atrial cardiomyopathy definition with data-driven thresholds and no external validation."
+  },
+  "43209255": {
+   "pmid": "43209255",
+   "cardiology_relevant": true,
+   "design": "observational",
+   "subspecialty": "electrophysiology",
+   "sample_size": 786,
+   "impact": 3,
+   "reason": "Multicentre real-world registry of a balloon-in-basket pulsed field ablation system showing short procedures and low complication rates, but retrospective with 73% follow-up."
+  },
+  "43205768": {
+   "pmid": "43205768",
+   "cardiology_relevant": true,
+   "design": "observational",
+   "subspecialty": "cardiac_surgery",
+   "sample_size": 2986,
+   "impact": 3,
+   "reason": "Propensity-matched comparison across separate cohorts suggesting Cox maze plus appendage occlusion beats occlusion alone; clinically important question but substantial residual confounding."
+  },
+  "43205529": {
+   "pmid": "43205529",
+   "cardiology_relevant": true,
+   "design": "observational",
+   "subspecialty": "electrophysiology",
+   "sample_size": 925,
+   "impact": 2,
+   "reason": "Multicentre cohort showing TAPSE predicts in-hospital mortality in electrical storm; prognostic marker without management implications."
+  },
+  "43202370": {
+   "pmid": "43202370",
+   "cardiology_relevant": true,
+   "design": "rct_secondary",
+   "subspecialty": "interventional",
+   "sample_size": 657,
+   "impact": 3,
+   "reason": "Post hoc biomarker analysis showing hs-cTnI thresholds overdiagnose periprocedural myocardial infarction; relevant to trial definitions rather than patient care."
+  },
+  "43202367": {
+   "pmid": "43202367",
+   "cardiology_relevant": true,
+   "design": "observational",
+   "subspecialty": "interventional",
+   "sample_size": 500,
+   "impact": 3,
+   "reason": "Prospective multicentre registry showing high diagnostic yield and safety of invasive coronary function testing in INOCA, but diagnostic yield work without outcome data."
+  },
+  "43186714": {
+   "pmid": "43186714",
+   "cardiology_relevant": true,
+   "design": "observational",
+   "subspecialty": "interventional",
+   "sample_size": 385,
+   "impact": 2,
+   "reason": "Retrospective imaging cohort linking one-year appendage patency to thromboembolism with wide confidence intervals and few events."
+  },
+  "43181303": {
+   "pmid": "43181303",
+   "cardiology_relevant": true,
+   "design": "observational",
+   "subspecialty": "heart_failure",
+   "sample_size": 576,
+   "impact": 3,
+   "reason": "Multicentre network describing ten-year outcomes and relapse after LVAD weaning for myocardial recovery; informative for a niche but growing population."
+  },
+  "43211868": {
+   "pmid": "43211868",
+   "cardiology_relevant": true,
+   "design": "observational",
+   "subspecialty": "cardiac_surgery",
+   "sample_size": 243301,
+   "impact": 3,
+   "reason": "Nationwide Medicare analysis of aortic annular enlargement trends showing higher early but lower five-year mortality; administrative data with unresolved selection effects."
+  },
+  "43209073": {
+   "pmid": "43209073",
+   "cardiology_relevant": true,
+   "design": "other",
+   "subspecialty": "electrophysiology",
+   "sample_size": 822,
+   "impact": 2,
+   "reason": "Survey of physician and patient priorities to inform a core outcome set for ventricular tachycardia ablation trials."
+  },
+  "43205552": {
+   "pmid": "43205552",
+   "cardiology_relevant": true,
+   "design": "observational",
+   "subspecialty": "heart_failure",
+   "sample_size": 171,
+   "impact": 2,
+   "reason": "Exploratory single-centre biopsy study of intramural arteriolar vasculitis in heart transplant rejection with model-based registry projections."
   }
  },
  "summaries": {},
