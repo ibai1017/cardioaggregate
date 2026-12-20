@@ -53,7 +53,188 @@
   "43205554"
  ],
  "selected": [],
- "triage": {},
+ "triage": {
+  "43197428": {
+   "pmid": "43197428",
+   "cardiology_relevant": true,
+   "design": "rct",
+   "subspecialty": "prevention_lipids",
+   "sample_size": 49331,
+   "impact": 4,
+   "reason": "Large pragmatic randomized trial in 49,331 older women showing a light-touch activity intervention did not reduce major CVD events (HR 0.99), an important negative result for prevention."
+  },
+  "43209158": {
+   "pmid": "43209158",
+   "cardiology_relevant": false,
+   "design": "systematic_review",
+   "subspecialty": "general",
+   "sample_size": 187925,
+   "impact": 1,
+   "reason": "Obstetric screening for gestational diabetes with very low-certainty evidence; not cardiovascular medicine."
+  },
+  "43181264": {
+   "pmid": "43181264",
+   "cardiology_relevant": false,
+   "design": "rct",
+   "subspecialty": "general",
+   "sample_size": 1795,
+   "impact": 1,
+   "reason": "Malaria chemoprevention in children with sickle cell anaemia; important in global health but not cardiology beyond a small QT substudy."
+  },
+  "43179928": {
+   "pmid": "43179928",
+   "cardiology_relevant": false,
+   "design": "rct",
+   "subspecialty": "general",
+   "sample_size": 800,
+   "impact": 1,
+   "reason": "Phase 3 myeloma regimen trial with no cardiovascular content."
+  },
+  "43198583": {
+   "pmid": "43198583",
+   "cardiology_relevant": false,
+   "design": "rct",
+   "subspecialty": "acute_critical_care",
+   "sample_size": 442,
+   "impact": 2,
+   "reason": "Platform trial of oseltamivir in critically ill influenza; practice-relevant for intensivists rather than cardiologists."
+  },
+  "43186684": {
+   "pmid": "43186684",
+   "cardiology_relevant": true,
+   "design": "rct",
+   "subspecialty": "thrombosis_vascular",
+   "sample_size": 798,
+   "impact": 4,
+   "reason": "Double-blind placebo-controlled trial finding reduced-dose alteplase no better than anticoagulation alone in intermediate-risk pulmonary embolism, with more major bleeding; answers a long-debated question."
+  },
+  "43183201": {
+   "pmid": "43183201",
+   "cardiology_relevant": false,
+   "design": "rct",
+   "subspecialty": "general",
+   "sample_size": 173,
+   "impact": 2,
+   "reason": "Red-cell exchange in high-risk sickle cell disease is a haematology trial, although the enrolled population included pulmonary hypertension."
+  },
+  "43209274": {
+   "pmid": "43209274",
+   "cardiology_relevant": false,
+   "design": "systematic_review",
+   "subspecialty": "general",
+   "sample_size": 2158,
+   "impact": 1,
+   "reason": "Cochrane review of manual therapy for neck pain; unrelated to cardiovascular care."
+  },
+  "43197424": {
+   "pmid": "43197424",
+   "cardiology_relevant": true,
+   "design": "rct",
+   "subspecialty": "electrophysiology",
+   "sample_size": 60,
+   "impact": 3,
+   "reason": "First randomized data on ablation for asymptomatic AF, but only 60 patients, open-label, and the endpoint is arrhythmia recurrence without evidence of clinical benefit in a symptom-free population."
+  },
+  "43191343": {
+   "pmid": "43191343",
+   "cardiology_relevant": true,
+   "design": "other",
+   "subspecialty": "heart_failure",
+   "sample_size": null,
+   "impact": 2,
+   "reason": "State-of-the-art narrative review of concomitant HFpEF and atrial fibrillation; useful guidance but no new data."
+  },
+  "43198892": {
+   "pmid": "43198892",
+   "cardiology_relevant": true,
+   "design": "observational",
+   "subspecialty": "heart_failure",
+   "sample_size": 10,
+   "impact": 2,
+   "reason": "Single-arm first-in-human pilot of subcutaneous cardiac microcurrent therapy in ten patients with an ejection fraction endpoint; hypothesis-generating only."
+  },
+  "43198584": {
+   "pmid": "43198584",
+   "cardiology_relevant": false,
+   "design": "observational",
+   "subspecialty": "general",
+   "sample_size": 56949935,
+   "impact": 2,
+   "reason": "Whole-population atlas across 5,249 diseases is a major data-infrastructure contribution but is not focused on cardiovascular practice."
+  },
+  "43196887": {
+   "pmid": "43196887",
+   "cardiology_relevant": true,
+   "design": "other",
+   "subspecialty": "electrophysiology",
+   "sample_size": null,
+   "impact": 2,
+   "reason": "Narrative review of repeat ablation after durable pulmonary vein isolation that mainly documents the evidence gap."
+  },
+  "43196879": {
+   "pmid": "43196879",
+   "cardiology_relevant": true,
+   "design": "observational",
+   "subspecialty": "prevention_lipids",
+   "sample_size": 459737,
+   "impact": 3,
+   "reason": "Large UK Biobank analysis comparing 12 risk factors across 9 cardiovascular conditions; informative framework but descriptive and not practice changing."
+  },
+  "43192690": {
+   "pmid": "43192690",
+   "cardiology_relevant": true,
+   "design": "observational",
+   "subspecialty": "electrophysiology",
+   "sample_size": 50,
+   "impact": 2,
+   "reason": "Small retrospective non-randomized comparison of limited versus extended ablation in de novo left atrial flutter."
+  },
+  "43181251": {
+   "pmid": "43181251",
+   "cardiology_relevant": true,
+   "design": "observational",
+   "subspecialty": "prevention_lipids",
+   "sample_size": 203275,
+   "impact": 3,
+   "reason": "Large pooled cohort analysis suggesting plant-based diet quality rather than ultra-processed content drives cardiometabolic risk, but based on food-frequency questionnaires."
+  },
+  "43179571": {
+   "pmid": "43179571",
+   "cardiology_relevant": true,
+   "design": "other",
+   "subspecialty": "prevention_lipids",
+   "sample_size": null,
+   "impact": 2,
+   "reason": "Narrative review proposing an unvalidated conceptual framework for extreme cardiovascular risk in older adults."
+  },
+  "43193140": {
+   "pmid": "43193140",
+   "cardiology_relevant": true,
+   "design": "observational",
+   "subspecialty": "heart_failure",
+   "sample_size": 8731287,
+   "impact": 4,
+   "reason": "Nationwide cohort of 8.7 million with independent validation showing carpal tunnel syndrome and other musculoskeletal events precede amyloidosis by a median 8.6 years, directly supporting earlier cardiac amyloidosis detection."
+  },
+  "43189028": {
+   "pmid": "43189028",
+   "cardiology_relevant": true,
+   "design": "other",
+   "subspecialty": "prevention_lipids",
+   "sample_size": null,
+   "impact": 2,
+   "reason": "Review of polygenic risk scores in cardiovascular disease; synthesis without new outcome data."
+  },
+  "43187137": {
+   "pmid": "43187137",
+   "cardiology_relevant": true,
+   "design": "rct_secondary",
+   "subspecialty": "structural_valve",
+   "sample_size": 1377,
+   "impact": 3,
+   "reason": "Prespecified non-randomized comparison within ENVISAGE-TAVI AF showing more bleeding when antiplatelet therapy is added to anticoagulation after TAVR; supports existing practice but is confounded by design."
+  }
+ },
  "summaries": {},
  "basis": {},
  "candidates": [
