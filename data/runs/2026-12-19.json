@@ -491,8 +491,48 @@
    "reason": "UNOS analysis showing the three-tier paediatric allocation system now transplants almost exclusively Status 1A patients; important for policy in a narrow population."
   }
  },
- "summaries": {},
- "basis": {},
+ "summaries": {
+  "43197428": {
+   "bottom_line": "A remotely delivered, light-touch physical activity intervention in 49,331 community-dwelling older women produced only small increases in self-reported activity and did not reduce major cardiovascular events over a median 8.7 years (HR 0.99; 95% CI 0.95-1.02). The intervention was safe, with no excess non-CVD death or hip fracture and slightly fewer falls.",
+   "design": "Pragmatic randomized clinical trial using a randomized consent design, embedded in the Women's Health Initiative Extension Study, 1:1 allocation stratified by age tertile, census region and outcomes source; intention-to-treat analysis with a median (IQR) 8.7 (5.8-9.1) years of follow-up",
+   "population": "49,331 community-dwelling women aged 66 to 99 years (mean [SD] age 79.7 [6.2] years) in the nationwide WHI Extension Study, without known dementia, self-reported inability to walk, nursing home residence or Spanish language preference; 86.8% White, 8.8% Black, 3.7% Hispanic or Latina; about one-third were already meeting the 150 minutes per week moderate-to-vigorous activity guideline at baseline",
+   "intervention": "Remotely delivered light-touch physical activity programme (n = 24,657): age-relevant national physical activity recommendations and behavioural change messaging through quarterly newsletters and brief monthly automated telephone messages, with optional monthly emails and a website, plus a National Institute on Aging exercise guide, tracking calendars, pedometers and resistance bands. No individualized advice, no structured programme and no prespecified adherence goals; 870 (3.5%) intervention participants opted out after the initial mailing",
+   "comparison": "Usual activity comparison group (n = 24,674), which received the standard annual WHI newsletter that did not focus on physical activity",
+   "outcomes": "Primary efficacy outcome, major clinical CVD events (composite of myocardial infarction, stroke and CVD death): annualized rates 2.88% with the intervention versus 2.92% with usual activity (hazard ratio 0.99; 95% CI 0.95-1.02). Primary safety outcomes: non-CVD death 3.30% versus 3.29% (P = .85) and hip fracture 0.98% versus 0.98% (P = .96). The trial had over 90% power to detect a 9% effect size for clinical CVD events.",
+   "key_results": [
+    "Behaviour change was small: the intervention group reported 3.2% more walking in MET-hours per week (P = .005), 1.5% less sitting time, 3.7% more total exercise, 3.4% more aerobic exercise and 4.4% more muscle-strengthening sessions per week (P < .001 for all except walking), equivalent to a mean difference of 0.58 MET-hours per week, or roughly 6 to 12 minutes of moderate activity per week.",
+    "Self-reported physical activity declined and sitting time increased over time in both groups; the intervention did not prevent the age-related decline.",
+    "In the accelerometry substudies (5,234 participants) there were no significant differences favouring the intervention group in any measurement.",
+    "Secondary CVD outcomes (coronary revascularization, venous thromboembolism, peripheral artery disease), cancers and total mortality were similar between groups.",
+    "Falls were slightly less frequent with the intervention: mean 0.55 versus 0.57 falls per year (difference -0.03 falls per year; P = .004). Clinical (non-hip) fractures did not differ.",
+    "The effect on the primary outcome was similar across all prespecified exploratory subgroups, including age, physical functioning, prevalent CVD, antihypertensive and lipid-lowering drug use, and baseline moderate-to-vigorous activity above or below 150 minutes per week.",
+    "Results did not differ by outcome ascertainment source (WHI adjudicated medical records versus CMS claims)."
+   ],
+   "strengths": [
+    "Very large (49,331 randomized), with nearly 9 years of follow-up and over 90% power for a 9% relative effect on the primary endpoint.",
+    "Randomized consent design embedded in an existing national cohort removed the volunteer selection bias of conventional exercise trials and tested the intervention as it would actually be deployed at population scale.",
+    "Enrolled a genuinely old population (mean age 79.7 years, range 66-99) that is usually excluded from cardiovascular prevention trials, with broad US geographic representation.",
+    "Hard, independently ascertained endpoints (WHI physician adjudication of medical records or CMS claims linkage), with concordant results across both sources.",
+    "Intention-to-treat analysis retained the 3.5% who opted out of the intervention; prespecified primary safety endpoints and a data safety monitoring board.",
+    "Publicly funded by the National Heart, Lung, and Blood Institute, with no commercial sponsor."
+   ],
+   "limitations": [
+    "The intervention achieved only a trivial behaviour change (about 0.58 MET-hours per week, or 6 to 12 minutes of moderate activity per week), so this is a failed intervention rather than a test of whether physical activity itself prevents CVD; the null result should not be read as evidence that exercise does not protect the heart.",
+    "The primary behavioural measures were self-reported (CHAMPS-based questionnaire), which is prone to reporting bias in an unblinded trial, and the accelerometry substudy in more than 5,000 participants showed no difference at all between groups.",
+    "No directly comparable pre-randomization measure of activity using the same instrument, so the baseline-to-follow-up change cannot be quantified.",
+    "Participants and intervention staff could not be blinded, and the control group was exposed to ubiquitous public messaging about exercise, further narrowing the contrast between arms.",
+    "About a third of participants already met activity guidelines and most were taking antihypertensive and lipid-lowering therapy, leaving limited room for an additional effect on CVD events.",
+    "Questionnaire return was incomplete (about 73-76% of expected forms), and the oldest women, who largely did not provide email addresses, received the least intervention contact.",
+    "Restricted to older women and predominantly White (86.8%); not generalizable to men or younger populations.",
+    "Secondary and subgroup analyses were not adjusted for multiplicity and the falls difference is of trivial magnitude."
+   ],
+   "editorial_take": null,
+   "practice_implications": "Keep recommending physical activity to older patients on the strength of the observational and physiological evidence, but do not expect a mailed or automated light-touch programme to change cardiovascular event rates: this trial shows such programmes barely shift behaviour in people in their late seventies and eighties. It is also reassuring on safety, with no increase in non-CVD death or hip fracture and marginally fewer falls, so there is no reason to withhold activity advice from very old patients. Meaningful activity change in this group will likely need individualized, supported or technology-enabled approaches, and whether any achievable increase in activity reduces events on top of guideline-directed risk factor therapy remains untested."
+  }
+ },
+ "basis": {
+  "43197428": "full text"
+ },
  "candidates": [
   {
    "pmid": "43213316",
