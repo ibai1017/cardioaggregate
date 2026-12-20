@@ -365,13 +365,34 @@
    "journal": "JAMA",
    "title": "Long-Term Legacy of Statins for Primary Cardiovascular Disease Prevention in Men: The West of Scotland Coronary Prevention Study.",
    "url": "https://doi.org/10.1001/jama.2026.22665"
+  },
+  "43186684": {
+   "digest": "2026-12-19",
+   "journal": "Lancet",
+   "title": "Reduced-dose intravenous thrombolysis for acute intermediate-risk pulmonary embolism (PEITHO-3): an international, randomised, double-blind, placebo-controlled trial.",
+   "url": "https://doi.org/10.1016/S0140-6736(26)02412-8"
+  },
+  "43193140": {
+   "digest": "2026-12-19",
+   "journal": "Eur J Prev Cardiol",
+   "title": "Musculoskeletal events and risk of incident amyloidosis in the general population.",
+   "url": "https://doi.org/10.1093/eurjpc/zwag612"
+  },
+  "43197428": {
+   "digest": "2026-12-19",
+   "journal": "JAMA Cardiol",
+   "title": "Physical Activity and Cardiovascular Disease in Older Women: The WHISH Randomized Clinical Trial.",
+   "url": "https://doi.org/10.1001/jamacardio.2026.5721"
   }
  },
  "editorials": {},
  "guidelines": {
   "2026accahaaafpaanpaccpacogamaaspcpcnaguidelineontheprimarypreventionofcardiovasculardiseaseareportoftheamericancollegeofcardiologyamericanheartassociationjointcommitteeonclinicalpracticeguidelines": "2026-12-13",
   "2026accprimarypreventionguidelineataglance": "2026-12-13",
+  "2026ahaaccamssmhrspacesscmrguidelineforthemanagementofhypertrophiccardiomyopathyareportoftheamericanheartassociationamericancollegeofcardiologyjointcommitteeonclinicalpracticeguidelines": "2026-12-19",
+  "heartfailuresocietyofamericaheartfailureassociationoftheeuropeansocietyofcardiologyandjapaneseheartfailuresocietypositionstatementonobesityandheartfailureaglobalperspective": "2026-12-19",
   "immunemediatedmyocardialinflammationmultimodalityimagingandaphenotypebasedframeworkfordiagnosisandmanagementascientificstatementfromtheamericanheartassociation": "2026-12-13",
+  "pharmacologicmanagementofmyocardialinfarction2026accscientificstatementareportoftheamericancollegeofcardiology": "2026-12-19",
   "virtualremoteandhybridcardiacrehabilitationascientificstatementfromtheamericanheartassociation": "2026-12-05"
  }
 }
