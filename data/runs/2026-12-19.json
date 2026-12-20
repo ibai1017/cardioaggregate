@@ -52,7 +52,11 @@
   "43184262",
   "43205554"
  ],
- "selected": [],
+ "selected": [
+  "43197428",
+  "43186684",
+  "43193140"
+ ],
  "triage": {
   "43197428": {
    "pmid": "43197428",
@@ -413,6 +417,78 @@
    "sample_size": 171,
    "impact": 2,
    "reason": "Exploratory single-centre biopsy study of intramural arteriolar vasculitis in heart transplant rejection with model-based registry projections."
+  },
+  "43205526": {
+   "pmid": "43205526",
+   "cardiology_relevant": true,
+   "design": "observational",
+   "subspecialty": "electrophysiology",
+   "sample_size": 773,
+   "impact": 2,
+   "reason": "Exploratory retrospective cohort of AI-ECG biological age gap after atrial fibrillation ablation; the authors state independent validation is required."
+  },
+  "43197919": {
+   "pmid": "43197919",
+   "cardiology_relevant": true,
+   "design": "observational",
+   "subspecialty": "prevention_lipids",
+   "sample_size": 3012755,
+   "impact": 2,
+   "reason": "Nationwide registry confirming sudden cardiac arrest is rare during marathons, but based on only 26 adjudicated events with race-level predictors."
+  },
+  "43197914": {
+   "pmid": "43197914",
+   "cardiology_relevant": true,
+   "design": "systematic_review",
+   "subspecialty": "prevention_lipids",
+   "sample_size": null,
+   "impact": 2,
+   "reason": "Review of positive psychological well-being and cardiovascular health concluding the intervention trials are inadequately powered for clinical outcomes."
+  },
+  "43196883": {
+   "pmid": "43196883",
+   "cardiology_relevant": true,
+   "design": "observational",
+   "subspecialty": "electrophysiology",
+   "sample_size": 2000,
+   "impact": 3,
+   "reason": "Large single-centre retrospective comparison favouring pulsed-field over radiofrequency ablation on recurrence and resource use, but non-randomized with baseline imbalance."
+  },
+  "43187133": {
+   "pmid": "43187133",
+   "cardiology_relevant": true,
+   "design": "observational",
+   "subspecialty": "interventional",
+   "sample_size": 1410,
+   "impact": 3,
+   "reason": "Propensity-matched registry analysis supporting a one-stent strategy for bifurcation lesions in high-risk patients; consistent with trial data but observational."
+  },
+  "43186695": {
+   "pmid": "43186695",
+   "cardiology_relevant": true,
+   "design": "observational",
+   "subspecialty": "electrophysiology",
+   "sample_size": 2000442,
+   "impact": 3,
+   "reason": "Nationwide analysis of two million ECGs describing how sex differences in QTc narrow with age; descriptive epidemiology that questions fixed sex-specific thresholds."
+  },
+  "43184262": {
+   "pmid": "43184262",
+   "cardiology_relevant": true,
+   "design": "observational",
+   "subspecialty": "electrophysiology",
+   "sample_size": 152,
+   "impact": 3,
+   "reason": "Multicentre retrospective cohort associating ablation within 48 hours with lower mortality after acute coronary syndrome, but small and open to confounding by indication."
+  },
+  "43205554": {
+   "pmid": "43205554",
+   "cardiology_relevant": true,
+   "design": "observational",
+   "subspecialty": "congenital",
+   "sample_size": 2077,
+   "impact": 3,
+   "reason": "UNOS analysis showing the three-tier paediatric allocation system now transplants almost exclusively Status 1A patients; important for policy in a narrow population."
   }
  },
  "summaries": {},
