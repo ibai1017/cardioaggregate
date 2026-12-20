@@ -560,11 +560,47 @@
    ],
    "editorial_take": null,
    "practice_implications": "PEITHO-3 gives no support for routinely adding reduced-dose systemic thrombolysis to anticoagulation in intermediate-risk pulmonary embolism, even in the higher-risk patients selected here by right ventricular dilatation, troponin elevation and a clinical severity criterion. Anticoagulation with close monitoring and reperfusion held in reserve for haemodynamic decompensation remains the default, and the two intracranial haemorrhages in the alteplase arm reinforce why. Because the trial accrued far fewer events than expected, a modest benefit has not been formally excluded, so this does not settle the question for the highest-risk end of the intermediate-risk spectrum, where catheter-directed approaches are still under study."
+  },
+  "43193140": {
+   "bottom_line": "Across 8,731,287 individuals in Danish nationwide and UK Biobank cohorts, carpal tunnel syndrome, spinal stenosis, trigger digit and hip osteoarthritis each preceded a diagnosis of amyloidosis by a median 8.6 years, with hazard ratios from 2.43 (95% CI 1.97-3.00) for spinal stenosis to 7.83 (6.54-9.36) for carpal tunnel syndrome. Two or more such events put the 10-year absolute risk at 3.2% in a 75-year-old man who also has atrial fibrillation.",
+   "design": "Observational cohort study: a Danish Nationwide Cohort as the derivation population (median follow-up 21.9 years) with validation in the UK Biobank (median follow-up 13.6 years) and the Copenhagen General Population Study; seven musculoskeletal events analysed individually and in combination",
+   "population": "8,731,287 individuals from the general population across the three cohorts combined, free of amyloidosis at baseline. The breakdown of participants by individual cohort, their age and sex distribution, and the number analysed in the Copenhagen General Population Study are not reported in the abstract.",
+   "intervention": "Exposure was a recorded diagnosis of any of seven musculoskeletal events, of which carpal tunnel syndrome, spinal stenosis, trigger digit and hip osteoarthritis proved informative; the remaining three events are not named in the abstract. Events were analysed individually and as a count (two or more versus none).",
+   "comparison": "Individuals in the same cohorts with no recorded musculoskeletal event",
+   "outcomes": "Incident amyloidosis: 1,842 diagnoses in the Danish Nationwide Cohort over a median 21.9 years and 522 in the UK Biobank over a median 13.6 years. Hazard ratios for individual events ranged from a minimum of 2.43 (95% CI, 1.97-3.00) for spinal stenosis to a maximum of 7.83 (6.54-9.36) for carpal tunnel syndrome, significant in both cohorts for carpal tunnel syndrome, spinal stenosis, trigger digit and hip osteoarthritis. P values are not reported in the abstract.",
+   "key_results": [
+    "Two or more musculoskeletal events versus none: HR 9.80 (7.72-12.5) in the Danish Nationwide Cohort and HR 5.89 (2.62-13.2) in the UK Biobank.",
+    "Median time from the musculoskeletal event to the amyloidosis diagnosis was 8.6 years, giving a long potential window for earlier detection.",
+    "Ten-year absolute risk of amyloidosis was 3.2% in men aged 75 years with two or more musculoskeletal events and atrial fibrillation at baseline.",
+    "More events, male sex, increasing age and atrial fibrillation were each associated with higher risk.",
+    "The abstract does not separate transthyretin from light-chain amyloidosis, nor cardiac from non-cardiac disease, and does not report results for the Copenhagen General Population Study separately or for the three musculoskeletal events that were not confirmed."
+   ],
+   "strengths": [
+    "Very large scale (8,731,287 individuals) with 1,842 and 522 incident cases, giving precise estimates for a disease too rare to study in ordinary cohorts.",
+    "Independent external validation in two separate populations, with the direction and significance of the main associations reproduced in both.",
+    "Long follow-up (median 21.9 years in the Danish cohort) that comfortably exceeds the 8.6-year median interval from musculoskeletal event to diagnosis.",
+    "Danish nationwide registry coverage avoids the volunteer selection and loss to follow-up that affect cohort studies with voluntary enrolment.",
+    "Reports absolute as well as relative risk in a clinically recognisable profile (a 75-year-old man with two or more events and atrial fibrillation), which is what a clinician needs to act on.",
+    "Combining the event count with age, sex and atrial fibrillation produces a risk gradient that could be applied at the bedside without new tests."
+   ],
+   "limitations": [
+    "Observational and registry-based: the associations are consistent with amyloid deposition causing the musculoskeletal disease, but ascertainment bias is a real alternative, since people who come to orthopaedic attention undergo more investigation and are more likely to have amyloidosis recognised.",
+    "Amyloidosis is identified from diagnostic codes, so cases are under-ascertained and probably skewed toward those with overt disease; the abstract does not describe validation of the diagnosis against biopsy, scintigraphy or genetic testing.",
+    "Amyloidosis type is not distinguished: transthyretin (wild-type and hereditary) and light-chain disease have entirely different implications, and cardiac involvement is not separated from systemic or localised disease.",
+    "No adjustment set is described in the abstract, so it is unclear whether the hazard ratios are crude or account for age, sex and comorbidity; the 9.80 hazard ratio for two or more events may partly reflect accumulated age and healthcare contact.",
+    "The UK Biobank estimate for two or more events is imprecise (5.89, 95% CI 2.62-13.2) and rests on few exposed cases, and the Copenhagen General Population Study results are not reported separately.",
+    "Hip osteoarthritis in particular is extremely common, so the positive predictive value of any single event remains low despite the high relative risk; the number needed to screen is not reported.",
+    "Predominantly Danish and UK populations of largely European ancestry, which limits generalisability, notably to populations where the hereditary V122I transthyretin variant is prevalent.",
+    "Funding and conflicts of interest are not reported in the material provided."
+   ],
+   "editorial_take": null,
+   "practice_implications": "This strengthens the case for treating a musculoskeletal history as an amyloidosis red flag rather than an incidental finding: when an older patient, especially a man, presents with unexplained left ventricular hypertrophy, heart failure with preserved ejection fraction, atrial fibrillation or conduction disease, ask specifically about prior carpal tunnel release, trigger digit, lumbar spinal stenosis surgery and hip osteoarthritis, and let two or more of these lower the threshold for bone scintigraphy and a monoclonal protein screen. The median 8.6-year lead time means the orthopaedic event usually arrives long before the cardiac presentation, which is the argument for flagging these patients prospectively. It does not justify screening everyone with carpal tunnel syndrome: even at a hazard ratio near 8 the 10-year absolute risk reached only 3.2% in the highest-risk profile described, so case finding should stay targeted to older patients who also have cardiac findings."
   }
  },
  "basis": {
   "43197428": "full text",
-  "43186684": "abstract"
+  "43186684": "abstract",
+  "43193140": "abstract"
  },
  "candidates": [
   {
